@@ -2,7 +2,7 @@
 
 ### Includes
 
-`#include "gpio.h"`
+* `#include "gpio.h"`
 
 ### Functions
 * `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
