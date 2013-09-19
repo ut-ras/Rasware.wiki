@@ -1,5 +1,7 @@
 `#include "gpio.h"`
 
+[Go to the source code for this file](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/motor.h)
+
 ### Functions
 * `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 * `void SetMotor(tMotor *mtr, float speed);`
