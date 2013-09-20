@@ -1,4 +1,15 @@
-***
+[Go to the source code for example_input.h](github.com/example_input.h)
+
+### Includes
+
+ * #include "gpio.h"
+
+### Functions
+
+ * `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
+ * `void SetMotor(tMotor *mtr, float speed);`
+
+### Function Documention
 
 `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 
