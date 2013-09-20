@@ -1,4 +1,4 @@
-[Go to the source code for adc.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/adc.h)
+[Go to the source code for ../Rasware2013/RASLib/inc/adc.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/../Rasware2013/RASLib/inc/adc.h)
 
 ### Includes
 
