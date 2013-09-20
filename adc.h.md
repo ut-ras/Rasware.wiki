@@ -1,11 +1,11 @@
 [Go to the source code for ../Rasware2013/RASLib/inc/adc.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/../Rasware2013/RASLib/inc/adc.h)
 
-### Includes
+### _Includes_
 
  * `#include "gpio.h"`
  * `#include "time.h"`
 
-### Functions
+### _Functions_
 
  * `tADC *InitializeADC(tPin pin);`
  * `float ADCRead(tADC *adc);`
@@ -13,11 +13,11 @@
  * `void ADCReadContinuouslyUS(tADC *adc, tTime us);`
  * `void ADCReadContinuously(tADC *adc, float s);`
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`tADC *InitializeADC(tPin pin);`
+###`tADC *InitializeADC(tPin pin);`
 
 Initializes an ADC on a pin
 
@@ -28,11 +28,11 @@ Initializes an ADC on a pin
  * Pointer to an initialized tADC, can be used by the ADCRead functions
 
 **Notes:**
- *  * Note: if ADC is not supported in hardware on the given pin, then a null pointer is returned
+ * if ADC is not supported in hardware on the given pin, then a null pointer is returned
 
 ***
 
-`float ADCRead(tADC *adc);`
+###`float ADCRead(tADC *adc);`
 
 Returns value on a pin used with the tADC provided
 
@@ -43,11 +43,11 @@ Returns value on a pin used with the tADC provided
  * Value measured as a percentage
 
 **Notes:**
- *  * Note: if the ADC is not continously reading, then the function will busy wait for the results
+ * if the ADC is not continously reading, then the function will busy wait for the results
 
 ***
 
-`void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
+###`void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
 
 Sets up an ADC to be run in the background
 
@@ -58,7 +58,7 @@ Sets up an ADC to be run in the background
 
 ***
 
-`void ADCReadContinuouslyUS(tADC *adc, tTime us);`
+###`void ADCReadContinuouslyUS(tADC *adc, tTime us);`
 
 Sets up an ADC to read indefinitly
 
@@ -67,12 +67,12 @@ Sets up an ADC to read indefinitly
  * `us` Time between calls to read the ADC specified in micro seconds
 
 **Notes:**
- *  * Note: Any following calls to ADCRead will return the most recent value
- *  * Note: If the passed time between calls is less than the time it takes for the ADC to complete, the ADC will read as fast as possible without overlap
+ * Any following calls to ADCRead will return the most recent value
+ * If the passed time between calls is less than the time it takes for the ADC to complete, the ADC will read as fast as possible without overlap
 
 ***
 
-`void ADCReadContinuously(tADC *adc, float s);`
+###`void ADCReadContinuously(tADC *adc, float s);`
 
 Sets up an ADC to read indefinitly
 
@@ -81,7 +81,7 @@ Sets up an ADC to read indefinitly
  * `s` Time between calls to read the ADC specified in seconds
 
 **Notes:**
- *  * Note: Any following calls to ADCRead will return the most recent value
- *  * Note: If the passed time between calls is less than the time it takes for the ADC to complete, the ADC will read as fast as possible without overlap
+ * Any following calls to ADCRead will return the most recent value
+ * If the passed time between calls is less than the time it takes for the ADC to complete, the ADC will read as fast as possible without overlap
 
 ***
