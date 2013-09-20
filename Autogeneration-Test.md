@@ -1,8 +1,8 @@
-[Go to the source code for example_input.h](github.com/example_input.h)
+[Go to the source code for example_input.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc//example_input.h)
 
 ### Includes
 
- * #include "gpio.h"
+ * `#include "gpio.h"`
 
 ### Functions
 
@@ -10,6 +10,8 @@
  * `void SetMotor(tMotor *mtr, float speed);`
 
 ### Function Documention
+
+***
 
 `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 
