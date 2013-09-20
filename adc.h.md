@@ -7,7 +7,7 @@
 
 ### _Functions_
 
- * `tADC *InitializeADC(tPin pin);`
+ * [`tADC *InitializeADC(tPin pin);`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#tadc-initializeadctpin-pin)
  * `float ADCRead(tADC *adc);`
  * `void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
  * `void ADCReadContinuouslyUS(tADC *adc, tTime us);`
