@@ -1,4 +1,4 @@
-[Go to the source code for example_input.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc//example_input.h)
+[Go to the source code for example_input.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/motor.h/example_input.h)
 
 ### Includes
 
