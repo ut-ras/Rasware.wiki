@@ -1,5 +1,11 @@
 [Go to the source code for i2c.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/i2c.h)
 
+[
+    void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, 
+                              const unsigned char *sendData, unsigned int sendLen,
+                              unsigned char *recData, unsigned int recLen,
+                              tCallback callback, void *cbdata);
+](www.google.com)
 ### _Includes_
 
  * `#include "common.h"`
@@ -13,7 +19,6 @@
  * [`tBoolean I2CSend(tI2C *i2c, unsigned char addr, `](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2csendti2c-i2c-unsigned-char-addr-)
  * [`void I2CBackgroundReceive(tI2C *i2c, unsigned char addr, `](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#void-i2cbackgroundreceiveti2c-i2c-unsigned-char-addr-)
  * [`tBoolean I2CReceive(tI2C *i2c, unsigned char addr, `](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2creceiveti2c-i2c-unsigned-char-addr-)
- * [`void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, `](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#void-i2cbackgroundrequestti2c-i2c-unsigned-char-addr-)
  * [`tBoolean I2CRequest(tI2C *i2c, unsigned char addr, `](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2crequestti2c-i2c-unsigned-char-addr-)
 
 ### _Function Documention_
