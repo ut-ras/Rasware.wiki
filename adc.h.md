@@ -1,4 +1,4 @@
-[Go to the source code for ../Rasware2013/RASLib/inc/adc.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/../Rasware2013/RASLib/inc/adc.h)
+[Go to the source code for adc.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/adc.h)
 
 ### _Includes_
 
@@ -7,11 +7,11 @@
 
 ### _Functions_
 
- * [`tADC *InitializeADC(tPin pin);`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#tadc-initializeadctpin-pin)
- * `float ADCRead(tADC *adc);`
- * `void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
- * `void ADCReadContinuouslyUS(tADC *adc, tTime us);`
- * `void ADCReadContinuously(tADC *adc, float s);`
+ * [`tADC *InitializeADC(tPin pin);`](https://github.com/ut-ras/Rasware2013/wiki/tadc-initializeadctpin-pin)
+ * [`float ADCRead(tADC *adc);`](https://github.com/ut-ras/Rasware2013/wiki/float-adcreadtadc-adc)
+ * [`void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`](https://github.com/ut-ras/Rasware2013/wiki/void-adcbackgroundreadtadc-adc-tcallback-callback-void-data)
+ * [`void ADCReadContinuouslyUS(tADC *adc, tTime us);`](https://github.com/ut-ras/Rasware2013/wiki/void-adcreadcontinuouslyustadc-adc-ttime-us)
+ * [`void ADCReadContinuously(tADC *adc, float s);`](https://github.com/ut-ras/Rasware2013/wiki/void-adcreadcontinuouslytadc-adc-float-s)
 
 ### _Function Documention_
 
@@ -85,3 +85,4 @@ Sets up an ADC to read indefinitly
  * If the passed time between calls is less than the time it takes for the ADC to complete, the ADC will read as fast as possible without overlap
 
 ***
+
