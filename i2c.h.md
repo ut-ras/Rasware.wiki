@@ -45,7 +45,9 @@ Checks if the previous i2c transaction was successful
 
 ***
 
-###`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, `
+###`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, 
+                           const unsigned char *data, unsigned int len,
+                           tCallback callback, void *cbdata);`
 
 Sends data to an I2C address
 
