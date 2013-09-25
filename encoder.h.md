@@ -1,20 +1,20 @@
-[Go to the source code for encoder.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/encoder.h)
+[Go to the source code for encoder.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/encoder.h)
 
-### Includes
+### _Includes_
 
  * `#include "gpio.h"`
 
-### Functions
+### _Functions_
 
- * `tEncoder *InitializeEncoder(tPin a, tPin b, tBoolean invert);`
- * `signed long GetEncoder(tEncoder *enc);`
- * `void ResetEncoder(tEncoder *enc);`
+ * [`InitializeEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#tencoder-initializeencodertpin-a-tpin-b-tboolean-invert)
+ * [`GetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#signed-long-getencodertencoder-enc)
+ * [`ResetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#void-resetencodertencoder-enc)
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`tEncoder *InitializeEncoder(tPin a, tPin b, tBoolean invert);`
+###`tEncoder *InitializeEncoder(tPin a, tPin b, tBoolean invert);`
 
 Initializes an encoder on a pair of pins
 
@@ -28,7 +28,7 @@ Initializes an encoder on a pair of pins
 
 ***
 
-`signed long GetEncoder(tEncoder *enc);`
+###`signed long GetEncoder(tEncoder *enc);`
 
 Gets the accumulated value for an encoder
 
@@ -40,7 +40,7 @@ Gets the accumulated value for an encoder
 
 ***
 
-`void ResetEncoder(tEncoder *enc);`
+###`void ResetEncoder(tEncoder *enc);`
 
 Clears any ticks that have been accumulated for an encoder
 
