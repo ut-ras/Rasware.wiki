@@ -1,26 +1,26 @@
-[Go to the source code for common.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/common.h)
+[Go to the source code for common.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/common.h)
 
-### Includes
+### _Includes_
 
  * `#include <StellarisWare/inc/hw_types.h>`
  * `#include "uart.h"`
 
-### Functions
+### _Functions_
 
- * `void InitializeMCU(void);`
- * `void Dummy(void);`
+ * [`InitializeMCU`](https://github.com/ut-ras/Rasware2013/wiki/common.h#void-initializemcuvoid)
+ * [`Dummy`](https://github.com/ut-ras/Rasware2013/wiki/common.h#void-dummyvoid)
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`void InitializeMCU(void);`
+###`void InitializeMCU(void);`
 
 Sets up the LM4F to use RASLib
 
 ***
 
-`void Dummy(void);`
+###`void Dummy(void);`
 
 Function which does nothing
 
