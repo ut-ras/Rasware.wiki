@@ -1,24 +1,24 @@
-[Go to the source code for linesensor.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/linesensor.h)
+[Go to the source code for linesensor.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/linesensor.h)
 
-### Includes
+### _Includes_
 
  * `#include "time.h"`
  * `#include "i2c.h"`
 
-### Functions
+### _Functions_
 
- * `tLineSensor *InitializeLineSensor(tI2C *i2c, unsigned int address);`
- * `unsigned char LineSensorRead(tLineSensor *ls, float threshold);`
- * `tBoolean LineSensorReadArray(tLineSensor *ls, float *array);`
- * `void LineSensorBackgroundRead(tLineSensor *ls, tCallback callback, void *data);`
- * `void LineSensorReadContinuouslyUS(tLineSensor *ls, tTime us);`
- * `void LineSensorReadContinuously(tLineSensor *ls, float s);`
+ * [`InitializeLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#tlinesensor-initializelinesensorti2c-i2c-unsigned-int-address)
+ * [`LineSensorRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#unsigned-char-linesensorreadtlinesensor-ls-float-threshold)
+ * [`LineSensorReadArray`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#tboolean-linesensorreadarraytlinesensor-ls-float-array)
+ * [`LineSensorBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorbackgroundreadtlinesensor-ls-tcallback-callback-void-data)
+ * [`LineSensorReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorreadcontinuouslyustlinesensor-ls-ttime-us)
+ * [`LineSensorReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorreadcontinuouslytlinesensor-ls-float-s)
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`tLineSensor *InitializeLineSensor(tI2C *i2c, unsigned int address);`
+###`tLineSensor *InitializeLineSensor(tI2C *i2c, unsigned int address);`
 
 Initializes a line sensor with an address on an i2c bus
 
@@ -31,7 +31,7 @@ Initializes a line sensor with an address on an i2c bus
 
 ***
 
-`unsigned char LineSensorRead(tLineSensor *ls, float threshold);`
+###`unsigned char LineSensorRead(tLineSensor *ls, float threshold);`
 
 Returns the line sensor value measured as a bit-packed byte
 
@@ -43,12 +43,12 @@ Returns the line sensor value measured as a bit-packed byte
  * Value measured from the line sensors as a bit-packed byte, where each bit of the byte corresponds to the value of a single IR senor on the line sensor array
 
 **Notes:**
- *  * Note: if the line sensor is not continously reading, then the function will busy wait for the results
- *  * Note: if there is an error in the I2C module, the returned value will be all ones
+ * if the line sensor is not continously reading, then the function will busy wait for the results
+ * if there is an error in the I2C module, the returned value will be all ones
 
 ***
 
-`tBoolean LineSensorReadArray(tLineSensor *ls, float *array);`
+###`tBoolean LineSensorReadArray(tLineSensor *ls, float *array);`
 
 Puts the values read from the line sensor into an array of 8 floats
 
@@ -60,11 +60,11 @@ Puts the values read from the line sensor into an array of 8 floats
  * true if successful, otherwise it returns false and fills the array with infinities
 
 **Notes:**
- *  * Note: if the line sensor is not continously reading, then the function will busy wait for the results
+ * if the line sensor is not continously reading, then the function will busy wait for the results
 
 ***
 
-`void LineSensorBackgroundRead(tLineSensor *ls, tCallback callback, void *data);`
+###`void LineSensorBackgroundRead(tLineSensor *ls, tCallback callback, void *data);`
 
 Sets up a line sensor to be run in the background
 
@@ -75,7 +75,7 @@ Sets up a line sensor to be run in the background
 
 ***
 
-`void LineSensorReadContinuouslyUS(tLineSensor *ls, tTime us);`
+###`void LineSensorReadContinuouslyUS(tLineSensor *ls, tTime us);`
 
 Sets up an line sensor to be read indefinitly
 
@@ -84,12 +84,12 @@ Sets up an line sensor to be read indefinitly
  * `us` Time between calls to read the line sensor in microseconds
 
 **Notes:**
- *  * Note: Any following calls to LineSensorRead will return the most recent value
- *  * Note: If the passed time between calls is less than the time it takes for the line sensor read to complete, the line sensor will fire as fast as possible without overlap
+ * Any following calls to LineSensorRead will return the most recent value
+ * If the passed time between calls is less than the time it takes for the line sensor read to complete, the line sensor will fire as fast as possible without overlap
 
 ***
 
-`void LineSensorReadContinuously(tLineSensor *ls, float s);`
+###`void LineSensorReadContinuously(tLineSensor *ls, float s);`
 
 Sets up an line sensor to be read indefinitly
 
@@ -98,7 +98,7 @@ Sets up an line sensor to be read indefinitly
  * `s` Time between calls to read the line sensor in seconds
 
 **Notes:**
- *  * Note: Any following calls to LineSensorRead will return the most recent value
- *  * Note: If the passed time between calls is less than the time it takes for the line sensor read to complete, the line sensor will fire as fast as possible without overlap
+ * Any following calls to LineSensorRead will return the most recent value
+ * If the passed time between calls is less than the time it takes for the line sensor read to complete, the line sensor will fire as fast as possible without overlap
 
 ***
