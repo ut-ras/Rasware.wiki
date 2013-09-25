@@ -1,19 +1,19 @@
-[Go to the source code for motor.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/motor.h)
+[Go to the source code for motor.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/motor.h)
 
-### Includes
+### _Includes_
 
  * `#include "gpio.h"`
 
-### Functions
+### _Functions_
 
- * `tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
- * ` void SetMotor(tMotor *mtr, float speed);`
+ * [`InitializeMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#tmotor-initializemotortpin-a-tpin-b-tboolean-brake-tboolean-invert)
+ * [`SetMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#void-setmotortmotor-mtr-float-speed)
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
+###`tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 
 Initializes a motor on a pair of pins
 
@@ -28,7 +28,7 @@ Initializes a motor on a pair of pins
 
 ***
 
-` void SetMotor(tMotor *mtr, float speed);`
+###`void SetMotor(tMotor *mtr, float speed);`
 
 Sets a motor speed
 
