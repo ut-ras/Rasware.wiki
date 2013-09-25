@@ -1,30 +1,30 @@
-[Go to the source code for gpio.h](https://github.com/ut-ras/Rasware2013/blob/doxygen-documentation/RASLib/inc/gpio.h)
+[Go to the source code for gpio.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/gpio.h)
 
-### Includes
+### _Includes_
 
  * `#include "common.h"`
 
-### Functions
+### _Functions_
 
- * `void InitializeGPIO(void);`
- * `tBoolean GetPin(tPin pin);`
- * `void SetPin(tPin pin, tBoolean val);`
- * `void SetPinZ(tPin pin);`
- * `void PullUpPin(tPin pin);`
- * `void PullDownPin(tPin pin);`
- * `void CallOnPin(tCallback callback, void *data, tPin pin);`
+ * [`InitializeGPIO`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-initializegpiovoid)
+ * [`GetPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#tboolean-getpintpin-pin)
+ * [`SetPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-setpintpin-pin-tboolean-val)
+ * [`SetPinZ`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-setpinztpin-pin)
+ * [`PullUpPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-pulluppintpin-pin)
+ * [`PullDownPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-pulldownpintpin-pin)
+ * [`CallOnPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#void-callonpintcallback-callback-void-data-tpin-pin)
 
-### Function Documention
+### _Function Documention_
 
 ***
 
-`void InitializeGPIO(void);`
+###`void InitializeGPIO(void);`
 
 Initializes GPIO
 
 ***
 
-`tBoolean GetPin(tPin pin);`
+###`tBoolean GetPin(tPin pin);`
 
 Gets pin value as a boolean
 
@@ -36,7 +36,7 @@ Gets pin value as a boolean
 
 ***
 
-`void SetPin(tPin pin, tBoolean val);`
+###`void SetPin(tPin pin, tBoolean val);`
 
 Sets pin value as a boolean
 
@@ -46,7 +46,7 @@ Sets pin value as a boolean
 
 ***
 
-`void SetPinZ(tPin pin);`
+###`void SetPinZ(tPin pin);`
 
 Sets a pin into high impedance mode
 
@@ -55,7 +55,7 @@ Sets a pin into high impedance mode
 
 ***
 
-`void PullUpPin(tPin pin);`
+###`void PullUpPin(tPin pin);`
 
 Adds a weak pull up resistor to the pin
 
@@ -64,7 +64,7 @@ Adds a weak pull up resistor to the pin
 
 ***
 
-`void PullDownPin(tPin pin);`
+###`void PullDownPin(tPin pin);`
 
 Adds a weak pull down resistor to the pin
 
@@ -73,7 +73,7 @@ Adds a weak pull down resistor to the pin
 
 ***
 
-`void CallOnPin(tCallback callback, void *data, tPin pin);`
+###`void CallOnPin(tCallback callback, void *data, tPin pin);`
 
 Registers a callback to be called when the pin's value changes, the state of the
 
