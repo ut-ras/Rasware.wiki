@@ -6,16 +6,18 @@
 
 ### _Functions_
 
- * [`InitializePWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#tpwm-initializepwmtpin-pin-float-freq)
- * [`SetPWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#void-setpwmtpwm-pwm-float-duty-float-phase)
+ * [`InitializePWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#initializepwm)
+ * [`SetPWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#setpwm)
 
 ### _Function Documention_
 
 ***
 
-###`tPWM *InitializePWM(tPin pin, float freq);`
+###`InitializePWM`
 
 Initializes a PWM signal for a pin
+
+`tPWM *InitializePWM(tPin pin, float freq);`
 
 **Parameters:**
  * `pin` Pin that will output a PWM signal
@@ -29,9 +31,11 @@ Initializes a PWM signal for a pin
 
 ***
 
-###`void SetPWM(tPWM *pwm, float duty, float phase);`
+###`SetPWM`
 
 Sets a PWM duty cycle and phase
+
+`void SetPWM(tPWM *pwm, float duty, float phase);`
 
 **Parameters:**
  * `pwm` Initialized tPWM, returned by InitializePWM
