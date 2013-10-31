@@ -1,4 +1,4 @@
-[Go to the source code for encoder.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/encoder.h)
+Go to the source code for encoder.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/encoder.h)
 
 ### _Includes_
 
@@ -6,17 +6,19 @@
 
 ### _Functions_
 
- * [`InitializeEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#tencoder-initializeencodertpin-a-tpin-b-tboolean-invert)
- * [`GetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#signed-long-getencodertencoder-enc)
- * [`ResetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#void-resetencodertencoder-enc)
+ * [`InitializeEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#initializeencoder)
+ * [`GetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#getencoder)
+ * [`ResetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#resetencoder)
 
 ### _Function Documention_
 
 ***
 
-###`tEncoder *InitializeEncoder(tPin a, tPin b, tBoolean invert);`
+###`InitializeEncoder`
 
 Initializes an encoder on a pair of pins
+
+`tEncoder *InitializeEncoder(tPin a, tPin b, tBoolean invert);`
 
 **Parameters:**
  * `a` Pin that the encoder A line should be plugged into
@@ -28,9 +30,11 @@ Initializes an encoder on a pair of pins
 
 ***
 
-###`signed long GetEncoder(tEncoder *enc);`
+###`GetEncoder`
 
 Gets the accumulated value for an encoder
+
+`signed long GetEncoder(tEncoder *enc);`
 
 **Parameters:**
  * `enc` Pointer to a tEncoder that was returned by the InitializeEncoder function
@@ -40,9 +44,11 @@ Gets the accumulated value for an encoder
 
 ***
 
-###`void ResetEncoder(tEncoder *enc);`
+###`ResetEncoder`
 
 Clears any ticks that have been accumulated for an encoder
+
+`void ResetEncoder(tEncoder *enc);`
 
 **Parameters:**
  * `enc` Pointer to a tEncoder that was returned by the InitializeEncoder function
