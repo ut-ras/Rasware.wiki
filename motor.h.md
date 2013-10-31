@@ -6,16 +6,18 @@
 
 ### _Functions_
 
- * [`InitializeMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#tmotor-initializemotortpin-a-tpin-b-tboolean-brake-tboolean-invert)
- * [`SetMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#void-setmotortmotor-mtr-float-speed)
+ * [`InitializeMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#initializemotor)
+ * [`SetMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#setmotor)
 
 ### _Function Documention_
 
 ***
 
-###`tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
+###`InitializeMotor`
 
 Initializes a motor on a pair of pins
+
+`tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 
 **Parameters:**
  * `a` Pin that should plug into the IN1 motor line
@@ -28,9 +30,11 @@ Initializes a motor on a pair of pins
 
 ***
 
-###`void SetMotor(tMotor *mtr, float speed);`
+###`SetMotor`
 
 Sets a motor speed
+
+`void SetMotor(tMotor *mtr, float speed);`
 
 **Parameters:**
  * `mtr` Pointer to an initialized tMotor, returned by InitializeMotor
