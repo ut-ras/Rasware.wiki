@@ -6,48 +6,56 @@
 
 ### _Functions_
 
- * [`InitializeSystemTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#void-initializesystemtimevoid)
- * [`GetTimeUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#ttime-gettimeusvoid)
- * [`GetTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#float-gettimevoid)
- * [`CallInUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#int-callinustcallback-callback-void-data-ttime-us)
- * [`CallIn`](https://github.com/ut-ras/Rasware2013/wiki/time.h#int-callintcallback-callback-void-data-float-s)
- * [`CallEveryUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#int-calleveryustcallback-callback-void-data-ttime-us)
- * [`CallEvery`](https://github.com/ut-ras/Rasware2013/wiki/time.h#int-calleverytcallback-callback-void-data-float-s)
- * [`CallStop`](https://github.com/ut-ras/Rasware2013/wiki/time.h#void-callstopint-id)
- * [`WaitUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#void-waitusttime-ms)
- * [`Wait`](https://github.com/ut-ras/Rasware2013/wiki/time.h#void-waitfloat-s)
+ * [`InitializeSystemTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#initializesystemtime)
+ * [`GetTimeUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#gettimeus)
+ * [`GetTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#gettime)
+ * [`CallInUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callinus)
+ * [`CallIn`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callin)
+ * [`CallEveryUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#calleveryus)
+ * [`CallEvery`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callevery)
+ * [`CallStop`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callstop)
+ * [`WaitUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#waitus)
+ * [`Wait`](https://github.com/ut-ras/Rasware2013/wiki/time.h#wait)
 
 ### _Function Documention_
 
 ***
 
-###`void InitializeSystemTime(void);`
+###`InitializeSystemTime`
 
 Initializes a system timer with microsecond resolution
 
+`void InitializeSystemTime(void);`
+
 ***
 
-###`tTime GetTimeUS(void);`
+###`GetTimeUS`
 
 Outputs system time
+
+`tTime GetTimeUS(void);`
 
 **Returns:**
  * System time in microseconds
 
 ***
 
-###`float GetTime(void);`
+###`GetTime`
 
 Outputs system time
+
+`float GetTime(void);`
 
 **Returns:**
  * System time in seconds
 
 ***
 
-###`int CallInUS(tCallback callback, void *data, tTime us);`
+###`CallInUS`
 
 Schedules a callback function to be called in given time
+
+`int CallInUS(tCallback callback, void *data, tTime us);`
 
 **Parameters:**
  * `callback` Function that will be called
@@ -59,9 +67,11 @@ Schedules a callback function to be called in given time
 
 ***
 
-###`int CallIn(tCallback callback, void *data, float s);`
+###`CallIn`
 
 Schedules a callback function to be called in given time
+
+`int CallIn(tCallback callback, void *data, float s);`
 
 **Parameters:**
  * `callback` Function that will be called
@@ -73,9 +83,11 @@ Schedules a callback function to be called in given time
 
 ***
 
-###`int CallEveryUS(tCallback callback, void *data, tTime us);`
+###`CallEveryUS`
 
 Schedules a callback function to be called repeatedly
+
+`int CallEveryUS(tCallback callback, void *data, tTime us);`
 
 **Parameters:**
  * `callback` Function that is called repeatedly
@@ -87,9 +99,11 @@ Schedules a callback function to be called repeatedly
 
 ***
 
-###`int CallEvery(tCallback callback, void *data, float s);`
+###`CallEvery`
 
 Schedules a callback function to be called repeatedly
+
+`int CallEvery(tCallback callback, void *data, float s);`
 
 **Parameters:**
  * `callback` Function that is called repeatedly
@@ -101,27 +115,33 @@ Schedules a callback function to be called repeatedly
 
 ***
 
-###`void CallStop(int id);`
+###`CallStop`
 
 Stops a pending call based on the passed identifier
+
+`void CallStop(int id);`
 
 **Parameters:**
  * `id` Value returned by CallEvery and CallIn functions
 
 ***
 
-###`void WaitUS(tTime ms);`
+###`WaitUS`
 
 Busy waits for given time
+
+`void WaitUS(tTime ms);`
 
 **Parameters:**
  * `ms` Amount of time to wait, specified in milliseconds
 
 ***
 
-###`void Wait(float s);`
+###`Wait`
 
 Busy waits for given time
+
+`void Wait(float s);`
 
 **Parameters:**
  * `s` Amount of time to wait, specified in seconds
