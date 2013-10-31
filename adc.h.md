@@ -21,6 +21,8 @@
 
 Initializes an ADC on a pin
 
+`tADC *InitializeADC(tPin pin);`
+
 **Parameters:**
  * `pin` Pin plugged into a servo
 
@@ -35,6 +37,8 @@ Initializes an ADC on a pin
 ###`ADCRead`
 
 Returns value on a pin used with the tADC provided
+
+`float ADCRead(tADC *adc);`
 
 **Parameters:**
  * `adc` Pointer to an initialized tADC, returned by InitializeADC
@@ -51,6 +55,8 @@ Returns value on a pin used with the tADC provided
 
 Sets up an ADC to be run in the background
 
+`void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
+
 **Parameters:**
  * `adc` Pointer to an initialized tADC, returned by InitializeADC
  * `callback` Function called the next time the ADC updates, in which a call to ADCRead will return with the newly obtained value immediately
@@ -61,6 +67,8 @@ Sets up an ADC to be run in the background
 ###`ADCReadContinuouslyUS`
 
 Sets up an ADC to read indefinitly
+
+`void ADCReadContinuouslyUS(tADC *adc, tTime us);`
 
 **Parameters:**
  * `adc` Pointer to an initialized tADC, returned by InitializeADC
@@ -75,6 +83,8 @@ Sets up an ADC to read indefinitly
 ###`ADCReadContinuously`
 
 Sets up an ADC to read indefinitly
+
+`void ADCReadContinuously(tADC *adc, float s);`
 
 **Parameters:**
  * `adc` Pointer to an initialized tADC, returned by InitializeADC
