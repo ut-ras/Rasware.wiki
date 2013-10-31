@@ -7,22 +7,24 @@
 
 ### _Functions_
 
- * [`InitializeI2C`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#ti2c-initializei2ctpin-sda-tpin-scl)
- * [`I2CSuccess`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2csuccessti2c-i2c)
- * [`I2CBackgroundSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#void-i2cbackgroundsendti2c-i2c-unsigned-char-addr-)
- * [`I2CSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2csendti2c-i2c-unsigned-char-addr-)
- * [`I2CBackgroundReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#void-i2cbackgroundreceiveti2c-i2c-unsigned-char-addr-)
- * [`I2CReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2creceiveti2c-i2c-unsigned-char-addr-)
- * [`I2CBackgroundRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#void-i2cbackgroundrequestti2c-i2c-unsigned-char-addr-)
- * [`I2CRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#tboolean-i2crequestti2c-i2c-unsigned-char-addr-)
+ * [`InitializeI2C`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#initializei2c)
+ * [`I2CSuccess`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2csuccess)
+ * [`I2CBackgroundSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundsend)
+ * [`I2CSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2csend)
+ * [`I2CBackgroundReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundreceive)
+ * [`I2CReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2creceive)
+ * [`I2CBackgroundRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundrequest)
+ * [`I2CRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2crequest)
 
 ### _Function Documention_
 
 ***
 
-###`tI2C *InitializeI2C(tPin sda, tPin scl);`
+###`InitializeI2C`
 
 Initializes an I2C module on a pair of pins
+
+`tI2C *InitializeI2C(tPin sda, tPin scl);`
 
 **Parameters:**
  * `sda` [TODO: describe sda]
@@ -33,9 +35,11 @@ Initializes an I2C module on a pair of pins
 
 ***
 
-###`tBoolean I2CSuccess(tI2C *i2c);`
+###`I2CSuccess`
 
 Checks if the previous i2c transaction was successful
+
+`tBoolean I2CSuccess(tI2C *i2c);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -45,9 +49,11 @@ Checks if the previous i2c transaction was successful
 
 ***
 
-###`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, .....`
+###`I2CBackgroundSend`
 
 Sends data to an I2C address
+
+`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -59,9 +65,11 @@ Sends data to an I2C address
 
 ***
 
-###`tBoolean I2CSend(tI2C *i2c, unsigned char addr, .....`
+###`I2CSend`
 
 Sends data to an I2C address
+
+`tBoolean I2CSend(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -74,9 +82,11 @@ Sends data to an I2C address
 
 ***
 
-###`void I2CBackgroundReceive(tI2C *i2c, unsigned char addr, .....`
+###`I2CBackgroundReceive`
 
 Receives data from an I2C address
+
+`void I2CBackgroundReceive(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -88,9 +98,11 @@ Receives data from an I2C address
 
 ***
 
-###`tBoolean I2CReceive(tI2C *i2c, unsigned char addr, .....`
+###`I2CReceive`
 
 Receives data from an I2C address
+
+`tBoolean I2CReceive(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -103,9 +115,11 @@ Receives data from an I2C address
 
 ***
 
-###`void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, .....`
+###`I2CBackgroundRequest`
 
 Requests data from an I2C address (nonblocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
+
+`void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -119,9 +133,11 @@ Requests data from an I2C address (nonblocking). This is the same as two sequent
 
 ***
 
-###`tBoolean I2CRequest(tI2C *i2c, unsigned char addr, .....`
+###`I2CRequest`
 
 Requests data from an I2C address (blocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
+
+`tBoolean I2CRequest(tI2C *i2c, unsigned char addr, .....`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
