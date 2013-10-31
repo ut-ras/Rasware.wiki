@@ -7,20 +7,23 @@
 
 ### _Functions_
 
- * [`InitializeLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#tlinesensor-initializelinesensorti2c-i2c-unsigned-int-address)
- * [`LineSensorRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#unsigned-char-linesensorreadtlinesensor-ls-float-threshold)
- * [`LineSensorReadArray`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#tboolean-linesensorreadarraytlinesensor-ls-float-array)
- * [`LineSensorBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorbackgroundreadtlinesensor-ls-tcallback-callback-void-data)
- * [`LineSensorReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorreadcontinuouslyustlinesensor-ls-ttime-us)
- * [`LineSensorReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#void-linesensorreadcontinuouslytlinesensor-ls-float-s)
+ * [`InitializeI2CLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#initializei2clinesensor)
+ * [`InitializeGPIOLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#initializegpiolinesensor)
+ * [`LineSensorRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorread)
+ * [`LineSensorReadArray`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadarray)
+ * [`LineSensorBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorbackgroundread)
+ * [`LineSensorReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadcontinuouslyus)
+ * [`LineSensorReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadcontinuously)
 
 ### _Function Documention_
 
 ***
 
-###`tLineSensor *InitializeLineSensor(tI2C *i2c, unsigned int address);`
+###`InitializeI2CLineSensor`
 
 Initializes a line sensor with an address on an i2c bus
+
+`tLineSensor *InitializeI2CLineSensor(tI2C *i2c, unsigned int address);`
 
 **Parameters:**
  * `i2c` Pointer to an initialized tI2C, returned by InitializeI2C
@@ -31,9 +34,32 @@ Initializes a line sensor with an address on an i2c bus
 
 ***
 
-###`unsigned char LineSensorRead(tLineSensor *ls, float threshold);`
+###`InitializeGPIOLineSensor`
+
+Initializes a GPIO line sensor on the provided pins
+
+`tLineSensor *InitializeGPIOLineSensor(tPin p0, tPin p1, tPin p2, tPin p3, tPin p4, tPin p5, tPin p6, tPin p7);`
+
+**Parameters:**
+ * `p0` Pin plugged into sensor 0
+ * `p1` Pin plugged into sensor 1
+ * `p2` Pin plugged into sensor 2
+ * `p3` Pin plugged into sensor 3
+ * `p4` Pin plugged into sensor 4
+ * `p5` Pin plugged into sensor 5
+ * `p6` Pin plugged into sensor 6
+ * `p7` Pin plugged into sensor 7
+
+**Returns:**
+ * Pointer to an initialized tGPIOLineSensor, can be used by the GPIOLineSensorRead functions
+
+***
+
+###`LineSensorRead`
 
 Returns the line sensor value measured as a bit-packed byte
+
+`unsigned char LineSensorRead(tLineSensor *ls, float threshold);`
 
 **Parameters:**
  * `ls` Pointer to an initialized tLineSensor, returned by InitializeLineSensor
@@ -48,9 +74,11 @@ Returns the line sensor value measured as a bit-packed byte
 
 ***
 
-###`tBoolean LineSensorReadArray(tLineSensor *ls, float *array);`
+###`LineSensorReadArray`
 
 Puts the values read from the line sensor into an array of 8 floats
+
+`tBoolean LineSensorReadArray(tLineSensor *ls, float *array);`
 
 **Parameters:**
  * `ls` Pointer to an initialized tLineSensor, returned by InitializeLineSensor
@@ -64,9 +92,11 @@ Puts the values read from the line sensor into an array of 8 floats
 
 ***
 
-###`void LineSensorBackgroundRead(tLineSensor *ls, tCallback callback, void *data);`
+###`LineSensorBackgroundRead`
 
 Sets up a line sensor to be run in the background
+
+`void LineSensorBackgroundRead(tLineSensor *ls, tCallback callback, void *data);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tLineSensor, returned by InitializeLineSensor
@@ -75,9 +105,11 @@ Sets up a line sensor to be run in the background
 
 ***
 
-###`void LineSensorReadContinuouslyUS(tLineSensor *ls, tTime us);`
+###`LineSensorReadContinuouslyUS`
 
 Sets up an line sensor to be read indefinitly
+
+`void LineSensorReadContinuouslyUS(tLineSensor *ls, tTime us);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tLineSensor, returned by InitializeLineSensor
@@ -89,9 +121,11 @@ Sets up an line sensor to be read indefinitly
 
 ***
 
-###`void LineSensorReadContinuously(tLineSensor *ls, float s);`
+###`LineSensorReadContinuously`
 
 Sets up an line sensor to be read indefinitly
+
+`void LineSensorReadContinuously(tLineSensor *ls, float s);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tLineSensor, returned by InitializeLineSensor
