@@ -7,11 +7,11 @@
 
 ### _Functions_
 
- * [`InitializeADC`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#tadc-initializeadctpin-pin)
- * [`ADCRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#float-adcreadtadc-adc)
- * [`ADCBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#void-adcbackgroundreadtadc-adc-tcallback-callback-void-data)
- * [`ADCReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#void-adcreadcontinuouslyustadc-adc-ttime-us)
- * [`ADCReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#void-adcreadcontinuouslytadc-adc-float-s)
+ * [`InitializeADC`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#initializeadc)
+ * [`ADCRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcread)
+ * [`ADCBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcbackgroundread)
+ * [`ADCReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcreadcontinuouslyus)
+ * [`ADCReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcreadcontinuously)
 
 ### _Function Documention_
 
