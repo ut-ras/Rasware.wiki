@@ -7,16 +7,18 @@
 
 ### _Functions_
 
- * [`InitializeServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#tservo-initializeservotpin-pin)
- * [`SetServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#void-setservotservo-servo-float-value)
+ * [`InitializeServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#initializeservo)
+ * [`SetServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#setservo)
 
 ### _Function Documention_
 
 ***
 
-###`tServo *InitializeServo(tPin pin);`
+###`InitializeServo`
 
 Initializes a servo on a pin
+
+`tServo *InitializeServo(tPin pin);`
 
 **Parameters:**
  * `pin` Pin plugged into a servo
@@ -26,9 +28,11 @@ Initializes a servo on a pin
 
 ***
 
-###`void SetServo(tServo *servo, float value);`
+###`SetServo`
 
 Sets a servo to a specified position
+
+`void SetServo(tServo *servo, float value);`
 
 **Parameters:**
  * `servo` Pointer to an initialized tServo, returned by InitializeServo
