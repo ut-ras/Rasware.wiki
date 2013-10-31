@@ -17,7 +17,7 @@
 
 ***
 
-###`tADC *InitializeADC(tPin pin);`
+###`InitializeADC`
 
 Initializes an ADC on a pin
 
@@ -32,7 +32,7 @@ Initializes an ADC on a pin
 
 ***
 
-###`float ADCRead(tADC *adc);`
+###`ADCRead`
 
 Returns value on a pin used with the tADC provided
 
@@ -47,7 +47,7 @@ Returns value on a pin used with the tADC provided
 
 ***
 
-###`void ADCBackgroundRead(tADC *adc, tCallback callback, void *data);`
+###`ADCBackgroundRead`
 
 Sets up an ADC to be run in the background
 
@@ -58,7 +58,7 @@ Sets up an ADC to be run in the background
 
 ***
 
-###`void ADCReadContinuouslyUS(tADC *adc, tTime us);`
+###`ADCReadContinuouslyUS`
 
 Sets up an ADC to read indefinitly
 
@@ -72,7 +72,7 @@ Sets up an ADC to read indefinitly
 
 ***
 
-###`void ADCReadContinuously(tADC *adc, float s);`
+###`ADCReadContinuously`
 
 Sets up an ADC to read indefinitly
 
