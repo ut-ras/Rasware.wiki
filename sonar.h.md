@@ -7,19 +7,21 @@
 
 ### _Functions_
 
- * [`InitializeSonar`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#tsonar-initializesonartpin-trigger-tpin-echo)
- * [`SonarRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#float-sonarreadtsonar-snr)
- * [`SonarBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#void-sonarbackgroundreadtsonar-snr-tcallback-callback-void-data)
- * [`SonarReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#void-sonarreadcontinuouslyustsonar-snr-ttime-us)
- * [`SonarReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#void-sonarreadcontinuouslytsonar-snr-float-s)
+ * [`InitializeSonar`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#initializesonar)
+ * [`SonarRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarread)
+ * [`SonarBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarbackgroundread)
+ * [`SonarReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarreadcontinuouslyus)
+ * [`SonarReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarreadcontinuously)
 
 ### _Function Documention_
 
 ***
 
-###`tSonar *InitializeSonar(tPin trigger, tPin echo);`
+###`InitializeSonar`
 
 Initializes a sonar on a pair of pin
+
+`tSonar *InitializeSonar(tPin trigger, tPin echo);`
 
 **Parameters:**
  * `trigger` Pin plugged into the sonar's tigger line
@@ -30,9 +32,11 @@ Initializes a sonar on a pair of pin
 
 ***
 
-###`float SonarRead(tSonar *snr);`
+###`SonarRead`
 
 Returns the distance measured from the sonar
+
+`float SonarRead(tSonar *snr);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tSonar, returned by InitializeSonar
@@ -45,9 +49,11 @@ Returns the distance measured from the sonar
 
 ***
 
-###`void SonarBackgroundRead(tSonar *snr, tCallback callback, void *data);`
+###`SonarBackgroundRead`
 
 Sets up an sonar to be run in the background
+
+`void SonarBackgroundRead(tSonar *snr, tCallback callback, void *data);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tSonar, returned by InitializeSonar
@@ -56,9 +62,11 @@ Sets up an sonar to be run in the background
 
 ***
 
-###`void SonarReadContinuouslyUS(tSonar *snr, tTime us);`
+###`SonarReadContinuouslyUS`
 
 Sets up an sonar to read indefinitly
+
+`void SonarReadContinuouslyUS(tSonar *snr, tTime us);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tSonar, returned by InitializeSonar
@@ -70,9 +78,11 @@ Sets up an sonar to read indefinitly
 
 ***
 
-###`void SonarReadContinuously(tSonar *snr, float s);`
+###`SonarReadContinuously`
 
 Sets up an sonar to read indefinitly
+
+`void SonarReadContinuously(tSonar *snr, float s);`
 
 **Parameters:**
  * `snr` Pointer to an initialized tSonar, returned by InitializeSonar
