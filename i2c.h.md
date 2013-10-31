@@ -53,7 +53,7 @@ Checks if the previous i2c transaction was successful
 
 Sends data to an I2C address
 
-`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, .....`
+`void I2CBackgroundSend(tI2C *i2c, unsigned char addr, const unsigned char *data, unsigned int len, tCallback callback, void *cbdata);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -69,7 +69,7 @@ Sends data to an I2C address
 
 Sends data to an I2C address
 
-`tBoolean I2CSend(tI2C *i2c, unsigned char addr, .....`
+`tBoolean I2CSend(tI2C *i2c, unsigned char addr, const unsigned char *data, unsigned int len);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -86,7 +86,7 @@ Sends data to an I2C address
 
 Receives data from an I2C address
 
-`void I2CBackgroundReceive(tI2C *i2c, unsigned char addr, .....`
+`void I2CBackgroundReceive(tI2C *i2c, unsigned char addr, unsigned char *data, unsigned int len, tCallback callback, void *cbdata);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -102,7 +102,7 @@ Receives data from an I2C address
 
 Receives data from an I2C address
 
-`tBoolean I2CReceive(tI2C *i2c, unsigned char addr, .....`
+`tBoolean I2CReceive(tI2C *i2c, unsigned char addr, unsigned char* data, unsigned int len);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -119,7 +119,7 @@ Receives data from an I2C address
 
 Requests data from an I2C address (nonblocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
 
-`void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, .....`
+`void I2CBackgroundRequest(tI2C *i2c, unsigned char addr, const unsigned char *sendData, unsigned int sendLen, unsigned char *recData, unsigned int recLen, tCallback callback, void *cbdata);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
@@ -137,7 +137,7 @@ Requests data from an I2C address (nonblocking). This is the same as two sequent
 
 Requests data from an I2C address (blocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
 
-`tBoolean I2CRequest(tI2C *i2c, unsigned char addr, .....`
+`tBoolean I2CRequest(tI2C *i2c, unsigned char addr, const unsigned char *sendData, unsigned int sendLen, unsigned char *recData, unsigned int recLen);`
 
 **Parameters:**
  * `i2c` An initialized I2C module, which is returned by InitializeI2C
