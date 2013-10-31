@@ -7,21 +7,25 @@
 
 ### _Functions_
 
- * [`InitializeMCU`](https://github.com/ut-ras/Rasware2013/wiki/common.h#void-initializemcuvoid)
- * [`Dummy`](https://github.com/ut-ras/Rasware2013/wiki/common.h#void-dummyvoid)
+ * [`InitializeMCU`](https://github.com/ut-ras/Rasware2013/wiki/common.h#initializemcu)
+ * [`Dummy`](https://github.com/ut-ras/Rasware2013/wiki/common.h#dummy)
 
 ### _Function Documention_
 
 ***
 
-###`void InitializeMCU(void);`
+###`InitializeMCU`
 
 Sets up the LM4F to use RASLib
 
+`void InitializeMCU(void);`
+
 ***
 
-###`void Dummy(void);`
+###`Dummy`
 
 Function which does nothing
+
+`void Dummy(void);`
 
 ***
