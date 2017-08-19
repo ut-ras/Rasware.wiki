@@ -7,14 +7,14 @@
 
 ### _Functions_
 
- * [`InitializeServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#initializeservo)
- * [`SetServo`](https://github.com/ut-ras/Rasware2013/wiki/servo.h#setservo)
+ * [`InitializeServo`](#initializeservo)
+ * [`SetServo`](#setservo)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeServo`
+### `InitializeServo`
 
 Initializes a servo on a pin
 
@@ -28,7 +28,7 @@ Initializes a servo on a pin
 
 ***
 
-###`SetServo`
+### `SetServo`
 
 Sets a servo to a specified position
 
@@ -42,3 +42,4 @@ Sets a servo to a specified position
  * Servo output is 50hz with 2.5% to 12.5% duty cycle, centered at 7.5%. This function sets a servo value, with 0.0 being 2.5% and 1.0 being 12.5%
 
 ***
+
