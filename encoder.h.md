@@ -6,15 +6,15 @@
 
 ### _Functions_
 
- * [`InitializeEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#initializeencoder)
- * [`GetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#getencoder)
- * [`ResetEncoder`](https://github.com/ut-ras/Rasware2013/wiki/encoder.h#resetencoder)
+ * [`InitializeEncoder`](#initializeencoder)
+ * [`GetEncoder`](#getencoder)
+ * [`ResetEncoder`](#resetencoder)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeEncoder`
+### `InitializeEncoder`
 
 Initializes an encoder on a pair of pins
 
@@ -30,7 +30,7 @@ Initializes an encoder on a pair of pins
 
 ***
 
-###`GetEncoder`
+### `GetEncoder`
 
 Gets the accumulated value for an encoder
 
@@ -44,7 +44,7 @@ Gets the accumulated value for an encoder
 
 ***
 
-###`ResetEncoder`
+### `ResetEncoder`
 
 Clears any ticks that have been accumulated for an encoder
 
@@ -54,3 +54,4 @@ Clears any ticks that have been accumulated for an encoder
  * `enc` Pointer to a tEncoder that was returned by the InitializeEncoder function
 
 ***
+
