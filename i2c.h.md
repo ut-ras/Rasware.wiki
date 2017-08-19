@@ -7,20 +7,20 @@
 
 ### _Functions_
 
- * [`InitializeI2C`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#initializei2c)
- * [`I2CSuccess`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2csuccess)
- * [`I2CBackgroundSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundsend)
- * [`I2CSend`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2csend)
- * [`I2CBackgroundReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundreceive)
- * [`I2CReceive`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2creceive)
- * [`I2CBackgroundRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2cbackgroundrequest)
- * [`I2CRequest`](https://github.com/ut-ras/Rasware2013/wiki/i2c.h#i2crequest)
+ * [`InitializeI2C`](#initializei2c)
+ * [`I2CSuccess`](#i2csuccess)
+ * [`I2CBackgroundSend`](#i2cbackgroundsend)
+ * [`I2CSend`](#i2csend)
+ * [`I2CBackgroundReceive`](#i2cbackgroundreceive)
+ * [`I2CReceive`](#i2creceive)
+ * [`I2CBackgroundRequest`](#i2cbackgroundrequest)
+ * [`I2CRequest`](#i2crequest)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeI2C`
+### `InitializeI2C`
 
 Initializes an I2C module on a pair of pins
 
@@ -35,7 +35,7 @@ Initializes an I2C module on a pair of pins
 
 ***
 
-###`I2CSuccess`
+### `I2CSuccess`
 
 Checks if the previous i2c transaction was successful
 
@@ -49,7 +49,7 @@ Checks if the previous i2c transaction was successful
 
 ***
 
-###`I2CBackgroundSend`
+### `I2CBackgroundSend`
 
 Sends data to an I2C address
 
@@ -65,7 +65,7 @@ Sends data to an I2C address
 
 ***
 
-###`I2CSend`
+### `I2CSend`
 
 Sends data to an I2C address
 
@@ -82,7 +82,7 @@ Sends data to an I2C address
 
 ***
 
-###`I2CBackgroundReceive`
+### `I2CBackgroundReceive`
 
 Receives data from an I2C address
 
@@ -98,7 +98,7 @@ Receives data from an I2C address
 
 ***
 
-###`I2CReceive`
+### `I2CReceive`
 
 Receives data from an I2C address
 
@@ -115,7 +115,7 @@ Receives data from an I2C address
 
 ***
 
-###`I2CBackgroundRequest`
+### `I2CBackgroundRequest`
 
 Requests data from an I2C address (nonblocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
 
@@ -133,7 +133,7 @@ Requests data from an I2C address (nonblocking). This is the same as two sequent
 
 ***
 
-###`I2CRequest`
+### `I2CRequest`
 
 Requests data from an I2C address (blocking). This is the same as two sequential send and recieve calls but takes place in the internal state machine.
 
@@ -151,3 +151,4 @@ Requests data from an I2C address (blocking). This is the same as two sequential
  * true if successful
 
 ***
+
