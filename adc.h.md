@@ -7,17 +7,17 @@
 
 ### _Functions_
 
- * [`InitializeADC`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#initializeadc)
- * [`ADCRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcread)
- * [`ADCBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcbackgroundread)
- * [`ADCReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcreadcontinuouslyus)
- * [`ADCReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/adc.h#adcreadcontinuously)
+ * [`InitializeADC`](#initializeadc)
+ * [`ADCRead`](#adcread)
+ * [`ADCBackgroundRead`](#adcbackgroundread)
+ * [`ADCReadContinuouslyUS`](#adcreadcontinuouslyus)
+ * [`ADCReadContinuously`](#adcreadcontinuously)
 
 ### _Function Documention_
 
 ***
 
-### [`InitializeADC`](#initializeadc)
+### `InitializeADC`
 
 Initializes an ADC on a pin
 
@@ -34,9 +34,9 @@ Initializes an ADC on a pin
 
 ***
 
-### [`ADCRead`](#adcread)
+### `ADCRead`
 
-Returns value on a pin used with the tADC provided
+Returns the voltage on the pin provided to InitializeADC as a % of 3.3V. (%'s are always between 0.0 and 1.0)
 
 `float ADCRead(tADC *adc);`
 
@@ -51,7 +51,7 @@ Returns value on a pin used with the tADC provided
 
 ***
 
-### [`ADCBackgroundRead`](#adcbackgroundread)
+### `ADCBackgroundRead`
 
 Sets up an ADC to be run in the background
 
@@ -64,7 +64,7 @@ Sets up an ADC to be run in the background
 
 ***
 
-### [`ADCReadContinuouslyUS`](#adcreadcontinuouslyus)
+### `ADCReadContinuouslyUS`
 
 Sets up an ADC to read indefinitly
 
@@ -80,7 +80,7 @@ Sets up an ADC to read indefinitly
 
 ***
 
-### [`ADCReadContinuously`](#adcreadcontinuously)
+### `ADCReadContinuously`
 
 Sets up an ADC to read indefinitly
 
