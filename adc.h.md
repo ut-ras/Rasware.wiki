@@ -17,7 +17,7 @@
 
 ***
 
-###`InitializeADC`
+### [`InitializeADC`](#initializeadc)
 
 Initializes an ADC on a pin
 
@@ -34,7 +34,7 @@ Initializes an ADC on a pin
 
 ***
 
-###`ADCRead`
+### [`ADCRead`](#adcread)
 
 Returns value on a pin used with the tADC provided
 
@@ -51,7 +51,7 @@ Returns value on a pin used with the tADC provided
 
 ***
 
-###`ADCBackgroundRead`
+### [`ADCBackgroundRead`](#adcbackgroundread)
 
 Sets up an ADC to be run in the background
 
@@ -64,7 +64,7 @@ Sets up an ADC to be run in the background
 
 ***
 
-###`ADCReadContinuouslyUS`
+### [`ADCReadContinuouslyUS`](#adcreadcontinuouslyus)
 
 Sets up an ADC to read indefinitly
 
@@ -80,7 +80,7 @@ Sets up an ADC to read indefinitly
 
 ***
 
-###`ADCReadContinuously`
+### [`ADCReadContinuously`](#adcreadcontinuously)
 
 Sets up an ADC to read indefinitly
 
