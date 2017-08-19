@@ -7,14 +7,23 @@
 
 ### _Functions_
 
- * [`InitializeMCU`](https://github.com/ut-ras/Rasware2013/wiki/common.h#initializemcu)
- * [`Dummy`](https://github.com/ut-ras/Rasware2013/wiki/common.h#dummy)
+ * [`Dummy`](#dummy)
+ * [`InitializeMCU`](#initializemcu)
+ * [`OnHardFault`](#onhardfault)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeMCU`
+### `Dummy`
+
+Function which does nothing
+
+`void Dummy(void);`
+
+***
+
+### `InitializeMCU`
 
 Sets up the LM4F to use RASLib
 
@@ -22,10 +31,11 @@ Sets up the LM4F to use RASLib
 
 ***
 
-###`Dummy`
+### `OnHardFault`
 
-Function which does nothing
+Set up a function to be called on hard-fault.
 
-`void Dummy(void);`
+`void OnHardFault(tCallback cb, void *data);`
 
 ***
+
