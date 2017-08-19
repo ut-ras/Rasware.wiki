@@ -6,19 +6,19 @@
 
 ### _Functions_
 
- * [`InitializeGPIO`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#initializegpio)
- * [`GetPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#getpin)
- * [`SetPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#setpin)
- * [`SetPinZ`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#setpinz)
- * [`PullUpPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#pulluppin)
- * [`PullDownPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#pulldownpin)
- * [`CallOnPin`](https://github.com/ut-ras/Rasware2013/wiki/gpio.h#callonpin)
+ * [`InitializeGPIO`](#initializegpio)
+ * [`GetPin`](#getpin)
+ * [`SetPin`](#setpin)
+ * [`SetPinZ`](#setpinz)
+ * [`PullUpPin`](#pulluppin)
+ * [`PullDownPin`](#pulldownpin)
+ * [`CallOnPin`](#callonpin)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeGPIO`
+### `InitializeGPIO`
 
 Initializes GPIO
 
@@ -26,7 +26,7 @@ Initializes GPIO
 
 ***
 
-###`GetPin`
+### `GetPin`
 
 Gets pin value as a boolean
 
@@ -40,7 +40,7 @@ Gets pin value as a boolean
 
 ***
 
-###`SetPin`
+### `SetPin`
 
 Sets pin value as a boolean
 
@@ -52,7 +52,7 @@ Sets pin value as a boolean
 
 ***
 
-###`SetPinZ`
+### `SetPinZ`
 
 Sets a pin into high impedance mode
 
@@ -63,7 +63,7 @@ Sets a pin into high impedance mode
 
 ***
 
-###`PullUpPin`
+### `PullUpPin`
 
 Adds a weak pull up resistor to the pin
 
@@ -74,7 +74,7 @@ Adds a weak pull up resistor to the pin
 
 ***
 
-###`PullDownPin`
+### `PullDownPin`
 
 Adds a weak pull down resistor to the pin
 
@@ -85,7 +85,7 @@ Adds a weak pull down resistor to the pin
 
 ***
 
-###`CallOnPin`
+### `CallOnPin`
 
 Registers a callback to be called when the pin's value changes, the state of the
 
@@ -97,3 +97,4 @@ Registers a callback to be called when the pin's value changes, the state of the
  * `pin` Pin being listened to
 
 ***
+
