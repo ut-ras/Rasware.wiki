@@ -7,19 +7,19 @@
 
 ### _Functions_
 
- * [`InitializeI2CLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#initializei2clinesensor)
- * [`InitializeGPIOLineSensor`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#initializegpiolinesensor)
- * [`LineSensorRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorread)
- * [`LineSensorReadArray`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadarray)
- * [`LineSensorBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorbackgroundread)
- * [`LineSensorReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadcontinuouslyus)
- * [`LineSensorReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/linesensor.h#linesensorreadcontinuously)
+ * [`InitializeI2CLineSensor`](#initializei2clinesensor)
+ * [`InitializeGPIOLineSensor`](#initializegpiolinesensor)
+ * [`LineSensorRead`](#linesensorread)
+ * [`LineSensorReadArray`](#linesensorreadarray)
+ * [`LineSensorBackgroundRead`](#linesensorbackgroundread)
+ * [`LineSensorReadContinuouslyUS`](#linesensorreadcontinuouslyus)
+ * [`LineSensorReadContinuously`](#linesensorreadcontinuously)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeI2CLineSensor`
+### `InitializeI2CLineSensor`
 
 Initializes a line sensor with an address on an i2c bus
 
@@ -34,7 +34,7 @@ Initializes a line sensor with an address on an i2c bus
 
 ***
 
-###`InitializeGPIOLineSensor`
+### `InitializeGPIOLineSensor`
 
 Initializes a GPIO line sensor on the provided pins
 
@@ -55,7 +55,7 @@ Initializes a GPIO line sensor on the provided pins
 
 ***
 
-###`LineSensorRead`
+### `LineSensorRead`
 
 Returns the line sensor value measured as a bit-packed byte
 
@@ -74,7 +74,7 @@ Returns the line sensor value measured as a bit-packed byte
 
 ***
 
-###`LineSensorReadArray`
+### `LineSensorReadArray`
 
 Puts the values read from the line sensor into an array of 8 floats
 
@@ -92,7 +92,7 @@ Puts the values read from the line sensor into an array of 8 floats
 
 ***
 
-###`LineSensorBackgroundRead`
+### `LineSensorBackgroundRead`
 
 Sets up a line sensor to be run in the background
 
@@ -105,7 +105,7 @@ Sets up a line sensor to be run in the background
 
 ***
 
-###`LineSensorReadContinuouslyUS`
+### `LineSensorReadContinuouslyUS`
 
 Sets up an line sensor to be read indefinitly
 
@@ -121,7 +121,7 @@ Sets up an line sensor to be read indefinitly
 
 ***
 
-###`LineSensorReadContinuously`
+### `LineSensorReadContinuously`
 
 Sets up an line sensor to be read indefinitly
 
@@ -136,3 +136,4 @@ Sets up an line sensor to be read indefinitly
  * If the passed time between calls is less than the time it takes for the line sensor read to complete, the line sensor will fire as fast as possible without overlap
 
 ***
+
