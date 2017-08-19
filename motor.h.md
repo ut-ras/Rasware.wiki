@@ -6,18 +6,19 @@
 
 ### _Functions_
 
- * [`InitializeMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#initializemotor)
- * [`SetMotor`](https://github.com/ut-ras/Rasware2013/wiki/motor.h#setmotor)
+ * [`InitializeTLEMotor`](#initializetlemotor)
+ * [`InitializeServoMotor`](#initializeservomotor)
+ * [`SetMotor`](#setmotor)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeMotor`
+### `InitializeTLEMotor`
 
-Initializes a motor on a pair of pins
+Initializes a motor on a pair of pins for the TLE5205-2
 
-`tMotor *InitializeMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
+`tMotor *InitializeTLEMotor(tPin a, tPin b, tBoolean brake, tBoolean invert);`
 
 **Parameters:**
  * `a` Pin that should plug into the IN1 motor line
@@ -30,7 +31,22 @@ Initializes a motor on a pair of pins
 
 ***
 
-###`SetMotor`
+### `InitializeServoMotor`
+
+Initializes a motor on a single pin using rc pwm input
+
+`tMotor *InitializeServoMotor(tPin pin, tBoolean invert);`
+
+**Parameters:**
+ * `pin` PWM signal line to motor
+ * `invert` Flag to switch the direction that the motor will turn
+
+**Returns:**
+ * Pointer to an initialized tMotor, can be used by the SetMotor function
+
+***
+
+### `SetMotor`
 
 Sets a motor speed
 
@@ -41,3 +57,4 @@ Sets a motor speed
  * `speed` Float on range [-1, 1] where -1 means maximum backward speed and 1 means maximum forward speed
 
 ***
+
