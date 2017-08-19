@@ -7,17 +7,17 @@
 
 ### _Functions_
 
- * [`InitializeSonar`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#initializesonar)
- * [`SonarRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarread)
- * [`SonarBackgroundRead`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarbackgroundread)
- * [`SonarReadContinuouslyUS`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarreadcontinuouslyus)
- * [`SonarReadContinuously`](https://github.com/ut-ras/Rasware2013/wiki/sonar.h#sonarreadcontinuously)
+ * [`InitializeSonar`](#initializesonar)
+ * [`SonarRead`](#sonarread)
+ * [`SonarBackgroundRead`](#sonarbackgroundread)
+ * [`SonarReadContinuouslyUS`](#sonarreadcontinuouslyus)
+ * [`SonarReadContinuously`](#sonarreadcontinuously)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeSonar`
+### `InitializeSonar`
 
 Initializes a sonar on a pair of pin
 
@@ -32,7 +32,7 @@ Initializes a sonar on a pair of pin
 
 ***
 
-###`SonarRead`
+### `SonarRead`
 
 Returns the distance measured from the sonar
 
@@ -49,7 +49,7 @@ Returns the distance measured from the sonar
 
 ***
 
-###`SonarBackgroundRead`
+### `SonarBackgroundRead`
 
 Sets up an sonar to be run in the background
 
@@ -62,7 +62,7 @@ Sets up an sonar to be run in the background
 
 ***
 
-###`SonarReadContinuouslyUS`
+### `SonarReadContinuouslyUS`
 
 Sets up an sonar to read indefinitly
 
@@ -78,7 +78,7 @@ Sets up an sonar to read indefinitly
 
 ***
 
-###`SonarReadContinuously`
+### `SonarReadContinuously`
 
 Sets up an sonar to read indefinitly
 
@@ -93,3 +93,4 @@ Sets up an sonar to read indefinitly
  * If the passed time between calls is less than the time it takes for the sonar read to complete, the sonar will fire as fast as possible without overlap
 
 ***
+
