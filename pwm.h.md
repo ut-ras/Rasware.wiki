@@ -6,14 +6,14 @@
 
 ### _Functions_
 
- * [`InitializePWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#initializepwm)
- * [`SetPWM`](https://github.com/ut-ras/Rasware2013/wiki/pwm.h#setpwm)
+ * [`InitializePWM`](#initializepwm)
+ * [`SetPWM`](#setpwm)
 
 ### _Function Documention_
 
 ***
 
-###`InitializePWM`
+### `InitializePWM`
 
 Initializes a PWM signal for a pin
 
@@ -31,7 +31,7 @@ Initializes a PWM signal for a pin
 
 ***
 
-###`SetPWM`
+### `SetPWM`
 
 Sets a PWM duty cycle and phase
 
@@ -43,3 +43,4 @@ Sets a PWM duty cycle and phase
  * `phase` Phase of signal, specified as a percentage
 
 ***
+
