@@ -6,22 +6,22 @@
 
 ### _Functions_
 
- * [`InitializeSystemTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#initializesystemtime)
- * [`GetTimeUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#gettimeus)
- * [`GetTime`](https://github.com/ut-ras/Rasware2013/wiki/time.h#gettime)
- * [`CallInUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callinus)
- * [`CallIn`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callin)
- * [`CallEveryUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#calleveryus)
- * [`CallEvery`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callevery)
- * [`CallStop`](https://github.com/ut-ras/Rasware2013/wiki/time.h#callstop)
- * [`WaitUS`](https://github.com/ut-ras/Rasware2013/wiki/time.h#waitus)
- * [`Wait`](https://github.com/ut-ras/Rasware2013/wiki/time.h#wait)
+ * [`InitializeSystemTime`](#initializesystemtime)
+ * [`GetTimeUS`](#gettimeus)
+ * [`GetTime`](#gettime)
+ * [`CallInUS`](#callinus)
+ * [`CallIn`](#callin)
+ * [`CallEveryUS`](#calleveryus)
+ * [`CallEvery`](#callevery)
+ * [`CallStop`](#callstop)
+ * [`WaitUS`](#waitus)
+ * [`Wait`](#wait)
 
 ### _Function Documention_
 
 ***
 
-###`InitializeSystemTime`
+### `InitializeSystemTime`
 
 Initializes a system timer with microsecond resolution
 
@@ -29,7 +29,7 @@ Initializes a system timer with microsecond resolution
 
 ***
 
-###`GetTimeUS`
+### `GetTimeUS`
 
 Outputs system time
 
@@ -40,7 +40,7 @@ Outputs system time
 
 ***
 
-###`GetTime`
+### `GetTime`
 
 Outputs system time
 
@@ -51,7 +51,7 @@ Outputs system time
 
 ***
 
-###`CallInUS`
+### `CallInUS`
 
 Schedules a callback function to be called in given time
 
@@ -67,7 +67,7 @@ Schedules a callback function to be called in given time
 
 ***
 
-###`CallIn`
+### `CallIn`
 
 Schedules a callback function to be called in given time
 
@@ -83,7 +83,7 @@ Schedules a callback function to be called in given time
 
 ***
 
-###`CallEveryUS`
+### `CallEveryUS`
 
 Schedules a callback function to be called repeatedly
 
@@ -99,7 +99,7 @@ Schedules a callback function to be called repeatedly
 
 ***
 
-###`CallEvery`
+### `CallEvery`
 
 Schedules a callback function to be called repeatedly
 
@@ -115,7 +115,7 @@ Schedules a callback function to be called repeatedly
 
 ***
 
-###`CallStop`
+### `CallStop`
 
 Stops a pending call based on the passed identifier
 
@@ -126,7 +126,7 @@ Stops a pending call based on the passed identifier
 
 ***
 
-###`WaitUS`
+### `WaitUS`
 
 Busy waits for given time
 
@@ -137,7 +137,7 @@ Busy waits for given time
 
 ***
 
-###`Wait`
+### `Wait`
 
 Busy waits for given time
 
@@ -147,3 +147,4 @@ Busy waits for given time
  * `s` Amount of time to wait, specified in seconds
 
 ***
+
