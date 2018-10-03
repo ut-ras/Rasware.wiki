@@ -6,7 +6,7 @@
 3. [Introduction to C](tutorial-cbasics)
 4. [Variables and Data Types](tutorial-variables)
 5. [Control flow and Loops](tutorial-control)
-6. [Debugging](tutorial-debugging)
+6. [Debugging (because just compiling isn't enough)](tutorial-debugging)
 7. [Headers](tutorial-headers)
 8. [Functions](tutorial-functions)
 9. [Arrays](tutorial-arrays)
@@ -16,5 +16,5 @@
 ## Advanced Topics
 1. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
 2. [Pointers, Memory, and the Stack](tutorial-memory)
-3. [Advanced debugging (because just compiling isn't enough)](tutorial-advanced-debugging)
+3. [Advanced debugging (when you're too cool for printf)](tutorial-advanced-debugging)
 4. [Digital Signal Processing and Filtering](tutorial-dsp)
