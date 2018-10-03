@@ -2,6 +2,16 @@
 
 C is a programming language. This means that in order to run C code, you must first compile it into machine code (code made from 1s and 0s).
 
+## Hello, World!
+
+If you've never written a C program before, as is custom, follow this example:
+```c
+#include <stdio.h>
+int main() {
+    printf("Hello World!");
+}
+```
+
 ## Parts of a C program
 
 ```c
