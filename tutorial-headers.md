@@ -2,7 +2,7 @@
 
 C code comes in two types of files: ```.c``` files, and ```.h``` files. The ```.h``` files are called header files.
 
-**NOTE**: ```.c``` and ```.h``` files are more or less functionally equivalent. However, most tools will assume that ```.h``` files are header files, and most people will too. Don't be an asshole. Prototypes in ```.h```, and code in ```.c```.
+**NOTE**: ```.c``` and ```.h``` files are more or less functionally equivalent. However, most tools will assume that ```.h``` files are header files, and most people will too. Don't be an asshole. Put your [prototypes](tutorial-convention) in ```.h```, and code in ```.c```.
 
 ## Using headers
 Include header files using the ```#include``` macro. This gives you access to anything defined by that header.
