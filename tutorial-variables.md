@@ -37,3 +37,19 @@ int main() {
     printf("%d\n", x);     // Prints x; shows 100001
 }
 ```
+
+## Assignment
+In C, assignment is denoted with ```=```, with the value to be assigned on the left.
+```c
+x = 5;      // 5 -> x
+x = x + 1;  // x + 1 -> x
+```
+
+**WARNING**: assignment is always ```=```. Comparison is done with ```==```. For example,
+```c
+if(x = 5) {
+    printf("%d\n", x);
+}
+```
+
+will always print ```5```, since ```x = 5``` assigns x as 5.
