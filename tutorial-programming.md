@@ -20,5 +20,42 @@ In order to write code, check out a text editor, such as (in order of difficulty
 - Emacs (```sudo apt-get install emacs```)
 - Vi/Vim (```sudo apt-get install vim```; should come pre-installed on most distributions of Linux)
 
-## Git/GitHub
+## Git/GitHub and Version Control
+Version control is a process in which changes to a code base are tracked.
+
+We recommend that you use Git and GitHub to organize your Robotathon code. Git is the name of the version control software; GitHub (where Rasware is hosted!) is a service that runs a git server, and a web front end.
+
+### Fork and Clone Rasware
+First, one member of your team should fork Rasware by clicking the 'Fork' button at the top right of the Rasware repository. This repository should then be available at ```github.com/<your_username>/Rasware```.
+
+Then, clone the repository:
+```shell
+git clone https://github.com/<your_username>/Rasware
+```
+
+### Make changes and commit
+Once you make changes to a repository, the changes are initially stored on your local filesystem.
+```shell
+Local files <--> Staging area <--> Local Git <--> Remote Git (GitHub)
+```
+
+Add changes/files to the local staging area with
+```shell
+git add --all
+```
+
+Remove changes/files from the staging area with
+```shell
+git reset
+```
+
+"Commit" files from the staging area to the local git server
+```shell
+git commit
+```
+
+"Push" files from the local git server to the remote git server (GitHub):
+```shell
+git push
+```
 
