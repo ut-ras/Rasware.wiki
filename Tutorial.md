@@ -11,6 +11,7 @@
 8. [Functions](tutorial-functions)
 9. [Arrays](tutorial-arrays)
 10. [Make and Make accessories](tutorial-make)
+11. [Motors](tutorial-motors)
 
 ## Advanced Topics
 1. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
