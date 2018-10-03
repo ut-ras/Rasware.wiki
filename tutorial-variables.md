@@ -18,7 +18,7 @@ By default, the following types are available:
 | float | 4 | 4-byte floating point number (decimal number) |
 | double | 8 | Larger floating point number |
 
-NOTE: ```long long``` (64-bit integer) isn't fully supported by our compiler. Using a ```long long``` is just asking for trouble, especially if you attempt to divide it.
+**NOTE**: ```long long``` (64-bit integer) isn't fully supported by our compiler. Using a ```long long``` is just asking for trouble, especially if you attempt to divide it.
 
 More explicit types can be accessed by adding ```#include <stdint.h>``` to the top of the program. This gives you access to the following types:
 
