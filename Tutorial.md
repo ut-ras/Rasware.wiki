@@ -15,7 +15,8 @@
 
 ## Advanced Topics
 1. [How not to be an asshole: Convention and Standard Practices](tutorial-convention)
-2. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
-3. [Pointers, Memory, The Stack, and Segmentation Faults](tutorial-memory)
-4. [Advanced debugging (when you're too cool for printf)](tutorial-advanced-debugging)
-5. [Digital Signal Processing and Filtering](tutorial-dsp)
+2. [Git Good: Advanced Git Usage](tutorial-advanced-git)
+3. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
+4. [Pointers, Memory, The Stack, and Segmentation Faults](tutorial-memory)
+5. [Advanced debugging (when you're too cool for printf)](tutorial-advanced-debugging)
+6. [Digital Signal Processing and Filtering](tutorial-dsp)
