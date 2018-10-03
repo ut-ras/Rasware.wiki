@@ -14,7 +14,7 @@
 11. [Motors](tutorial-motors)
 
 ## Advanced Topics
-1. [How not to be an asshole: Convention and Standard Practices]
+1. [How not to be an asshole: Convention and Standard Practices](tutorial-convention)
 2. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
 3. [Pointers, Memory, The Stack, and Segmentation Faults](tutorial-memory)
 4. [Advanced debugging (when you're too cool for printf)](tutorial-advanced-debugging)
