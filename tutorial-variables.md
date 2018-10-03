@@ -1,0 +1,27 @@
+# Variables and Data Types
+
+In C, data is stored as variables.
+
+## Data Types
+Each variable is associated with a data type.
+
+By default, the following types are available:
+(this list is not complete)
+
+| Name | Size (bytes) | Description |
+| --- | --- | --- |
+| char | 1 | 8-bit number or single ASCII character |
+| int | 2 | 2-byte signed integer |
+| unsigned int | 2 | 2-byte unsigned integer |
+| long | 4 | Larger signed integer |
+| unsigned long | 4 | Larger unsigned integer |
+| float | 4 | 4-byte floating point number (decimal number) |
+| double | 8 | Larger floating point number |
+
+NOTE: ```long long``` (64-bit integer) isn't fully supported by our compiler. Using a ```long long``` is just asking for trouble, especially if you attempt to divide it.
+
+More explicit types can be accessed by adding ```#include <stdint.h>``` to the top of the program. This gives you access to the following types:
+| Name Format | Size | Example | Description |
+| --- | --- | --- | --- |
+| uintX_t | X | uint16_t | X-bit unsigned integer |
+| intX_t | X | int32_t | X-bit signed integer |
