@@ -1,3 +1,45 @@
-# Debugging
-
+# Debugging Embedded Code
 Now that you know a little about variables, if statements, and loops, you've probably run into (or are about to run into) a bug.
+
+Unlike a unix system, you can't just ```printf``` things. ```printf``` sends output to ```stdout```, which embedded systems (which lack operating systems) do not have.
+
+## LED Outputs
+The simplest, easiest, and least informative way to obtain debug output is through the onboard LEDs of the TM4C. This requires no additional hardware.
+
+```c
+#include <RASLib/inc/gpio.h>
+
+int main() {
+    InitializeGPIO();
+
+    SetPin(PIN_F1, true);    // Red channel
+    SetPin(PIN_F2, true);    // Blue channel
+    SetPin(PIN_F3, true);    // Green channel
+}
+```
+
+## Serial Output
+If you need any amount of information to debug your program (sensor inputs, current motor power, etc), your best bet is to output these values via Serial (Also referred to as 'UART': Universal Asynchronous Receiver Transmitter)
+
+```c
+#include <RASLib/inc/uart.h>
+
+int main() {
+    InitializeUART(115200);    // 115200 is the baudrate (number of bits per second).
+                               // This can be other numbers, but 115200 is generally
+                               // the highest stable baudrate.
+    Printf("Hello World!\n");  // Printf (with a capital p; from uart.h) supports format
+                               // strings, but some data types may not be supported.
+    Printf("%d + %d = %d", 1, 1, 2);
+}
+```
+
+To view the UART output, RASLib comes with a serial interface.
+
+```shell
+make flash
+make flash    # if the first one fails
+# Reset the TM4C AFTER the flash finishes
+# Please don't brick your TM4C
+make uart
+```
