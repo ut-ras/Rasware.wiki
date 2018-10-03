@@ -5,11 +5,23 @@ C is a programming language. This means that in order to run C code, you must fi
 ## Hello, World!
 
 If you've never written a C program before, as is custom, follow this example:
+```shell
+touch hello.c
+emacs hello.c    # or other text editor
+```
+
+In your text editor:
 ```c
 #include <stdio.h>
 int main() {
-    printf("Hello World!");
+    printf("Hello World!\n");
 }
+```
+
+Finally, compile and run:
+```c
+gcc hello.c
+./a.out
 ```
 
 ## Parts of a C program
@@ -27,8 +39,8 @@ int main() {
 
 // Main function
 // All C programs must contain a 'int main' block
-int main() {                   // Logical blocks in C are wrapped with curly braces
-    printf("Hello World!");    // All C statements end with semicolons
-                               // The compiler will be very angry if you forget one
+int main() {                     // Logical blocks in C are wrapped with curly braces
+    printf("Hello World!\n");    // All C statements end with semicolons
+                                 // The compiler will be very angry if you forget one
 }
 ```
