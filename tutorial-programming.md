@@ -36,7 +36,7 @@ git clone https://github.com/<your_username>/Rasware
 ### Make changes and commit
 Once you make changes to a repository, the changes are initially stored on your local filesystem.
 ```shell
-Local files <--> Staging area <--> Local Git <--> Remote Git (GitHub)
+Local files <-add-> Staging area <-commit-> Local Git <-push-> Remote Git (GitHub)
 ```
 
 Add changes/files to the local staging area with
