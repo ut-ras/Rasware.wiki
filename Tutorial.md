@@ -6,10 +6,11 @@
 3. [Introduction to C](tutorial-cbasics)
 4. [Variables and Data Types](tutorial-variables)
 5. [Control flow and Loops](tutorial-control)
-6. [Headers](tutorial-headers)
-7. [Functions](tutorial-functions)
-8. [Arrays](tutorial-arrays)
-9. [Make and Make accessories](tutorial-make)
+6. [Debugging](tutorial-debugging)
+7. [Headers](tutorial-headers)
+8. [Functions](tutorial-functions)
+9. [Arrays](tutorial-arrays)
+10. [Make and Make accessories](tutorial-make)
 
 ## Advanced Topics
 1. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
