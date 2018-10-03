@@ -5,6 +5,7 @@ The TM4C is a development board made by TI for embedded systems development on t
 The ARM Cortex M4 is a single-core processor that runs at up to 80MHz, with 32kb of RAM and 256kb of ROM. What do these numbers mean?
 
 Clock speed:
+
 | Device | Clock Speed |
 | --- | --- |
 | Arduino | 16 MHz |
@@ -14,6 +15,7 @@ Clock speed:
 | LN2 Overclocked CPU | 7500 MHz |
 
 RAM:
+
 | Device | RAM |
 | --- | --- |
 | Arduino | 2 KB |
@@ -23,6 +25,7 @@ RAM:
 | Maximum downloadable RAM | 0 KB |
 
 ROM / Storage:
+
 | Device | Storage |
 | --- | --- |
 | Arduino | 32 KB |
