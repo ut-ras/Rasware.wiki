@@ -13,4 +13,6 @@ void expensiveFunction() {
     SetPin(PIN_F1, false);
 }
 ```
-When probing pin F1, assuming no other functions modify that pin, the length of the positive pulse is then the amount of time taken to run this function
+When probing pin F1, assuming no other functions modify that pin, the length of the positive pulse is then the amount of time taken to run this function.
+
+**NOTE** This can also be done with an oscilloscope. You can check out Oscilloscope probes at the ECE checkout desk, or use the RAS Oscilloscope.
