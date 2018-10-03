@@ -2,16 +2,35 @@
 
 The TM4C is a development board made by TI for embedded systems development on the ARM Cortex M4 platform. In other words, they took a ARM Cortex M4, and slapped it onto a PCB.
 
-The ARM Cortex M4 is a single-core processor that runs at up to 80MHz, with 32kb of RAM and 256kb of ROM:
+The ARM Cortex M4 is a single-core processor that runs at up to 80MHz, with 32kb of RAM and 256kb of ROM. What do these numbers mean?
 
-| Device | Clock speed | RAM | ROM / Storage |
-| --- | --- | --- | --- |
-| Arduino | 16 MHz | 2KB | 32KB |
-| TM4C | 80 MHz | 32KB | 256KB |
-| Iphone | 1000 MHz | 8000KB | 32000000KB |
-| Laptop | 3500 MHz | 8000KB | 512000000KB |
+Clock speed:
+| Device | Clock Speed |
+| --- | --- |
+| Arduino | 16 MHz |
+| TM4C | 80 MHz |
+| Raspberry Pi Zero | 1000 MHz |
+| Typical Laptop (i7-7500u) | 3500 MHz |
+| LN2 Overclocked CPU | 7500 MHz |
 
-The processor has a single core, which means that it executes one thing at a time. If multiple things need to run at once, they need to [take turns](tutorial-interrupts).
+RAM:
+| Device | RAM |
+| --- | --- |
+| Arduino | 2 KB |
+| TM4C | 32 KB |
+| Raspberry Pi Zero | 512000 KB |
+| Typical Laptop | 8000000 KB |
+| Maximum downloadable RAM | 0 KB |
+
+ROM / Storage:
+| Device | Storage |
+| --- | --- |
+| Arduino | 32 KB |
+| TM4C | 256 KB |
+| 8GB SD Card | 8000000 KB |
+| Typical Laptop | 256000000 KB |
+| Linus Tech Tips | 1000000000000 KB |
+
 
 ## Computer Basics
 The ARM Cortex M4 uses a [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture).
