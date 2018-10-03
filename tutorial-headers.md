@@ -21,7 +21,7 @@ Include header files using the ```#include``` macro. This gives you access to an
 
 In order to use functions implemented in RASLib, you will need to ```#include``` them. Since RASLib is not a default system library, you'll have to include them relative to the root directory of your project (which is already configured in the makefile).
 
-Documentation for the RASLib headers can be found [here](wiki).
+Documentation for the RASLib headers can be found [here](home).
 
 ```c
 #include <RASLib/inc/common.h>
