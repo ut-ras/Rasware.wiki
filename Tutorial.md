@@ -15,5 +15,5 @@
 ## Advanced Topics
 1. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
 2. [Pointers, Memory, and the Stack](tutorial-memory)
-3. [High level debugging (because just compiling isn't enough)](tutorial-debugging)
+3. [Advanced debugging (because just compiling isn't enough)](tutorial-debugging)
 4. [Digital Signal Processing and Filtering](tutorial-dsp)
