@@ -4,9 +4,12 @@
 1. [What is a TM4C?](tutorial-about)
 2. [Programming Environments, Version Control, and Linux](tutorial-programming)
 3. [Introduction to C](tutorial-cbasics)
-4. [Control flow and Loops](tutorial-control)
-5. [Arrays](tutorial-arrays)
-6. [Make and Make accessories](tutorial-make)
+4. [Variables and Data Types](tutorial-variables)
+5. [Control flow and Loops](tutorial-control)
+6. [Headers](tutorial-headers)
+7. [Functions](tutorial-functions)
+8. [Arrays](tutorial-arrays)
+9. [Make and Make accessories](tutorial-make)
 
 ## Advanced Topics
 1. [Why you should care about ARM assembly (even though programming in it sucks)](tutorial-arm)
