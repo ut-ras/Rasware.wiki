@@ -26,3 +26,14 @@ More explicit types can be accessed by adding ```#include <stdint.h>``` to the t
 | --- | --- | --- | --- |
 | uintX_t | X | uint16_t | X-bit unsigned integer |
 | intX_t | X | int32_t | X-bit signed integer |
+
+## Declaring variables
+Declare a variable by putting the desired data type in front of the desired name:
+```c
+#include <stdint.h>
+int main() {
+    uint32_t x = 100000
+    x = x + 1
+    printf("%d\n", x);     // Prints x; shows 100001
+}
+```
