@@ -1,4 +1,4 @@
-# See the [Tutorial](Tutorial)!
+# For an introduction to C and embedded development, see the [Tutorial](Tutorial)!
 
 # Documentation
 
