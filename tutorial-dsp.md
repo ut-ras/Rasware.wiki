@@ -36,4 +36,4 @@ A PID controller ([Proportional-Integral-Derivative Controller](https://en.wikip
 
 The PID control function ```f``` for a device with error ```e``` is then
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=E=mc^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?"f(t) = K_p e(t) + K_i \int_0^t e(t)dt + K_d \frac{de(t)}{dt}"/></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=E=mc^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(t) = K_p e(t) + K_i \int_0^t e(t)dt + K_d \frac{de(t)}{dt}"/></a>
