@@ -15,7 +15,7 @@ void expensiveFunction() {
 ```
 When probing pin F1, assuming no other functions modify that pin, the length of the positive pulse is then the amount of time taken to run this function.
 
-**NOTE**: This can also be done with an oscilloscope. You can check out Oscilloscope probes at the ECE checkout desk, or use the RAS Oscilloscope.
+**NOTE**: This can also be done with an oscilloscope. You can check out oscilloscope probes at the ECE checkout desk for use in the ECE labs, or use the RAS Oscilloscope.
 
 ## Advanced Serial Monitoring
 There's nothing special about RASLib's ```make uart```; it's simply a [UART decoder](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter).
