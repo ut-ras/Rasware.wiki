@@ -20,3 +20,4 @@
 4. [Pointers, Memory, The Stack, and Segmentation Faults](tutorial-memory)
 5. [Advanced debugging (when you're too cool for printf)](tutorial-advanced-debugging)
 6. [Digital Signal Processing, Filtering, and Control](tutorial-dsp)
+7. [Only good for exams: The Case Against Recursion](tutorial-recursion)
