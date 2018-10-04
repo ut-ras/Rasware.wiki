@@ -16,3 +16,19 @@ void expensiveFunction() {
 When probing pin F1, assuming no other functions modify that pin, the length of the positive pulse is then the amount of time taken to run this function.
 
 **NOTE**: This can also be done with an oscilloscope. You can check out Oscilloscope probes at the ECE checkout desk, or use the RAS Oscilloscope.
+
+## Advanced Serial Monitoring
+There's nothing special about RASLib's ```make uart```. It's simply a [UART decoder](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter).
+
+As such, there's absolutely nothing stopping you from making a more sophisticated tool. For example, Python's [pyserial](https://pythonhosted.org/pyserial/) is an excellent tool to use:
+
+(Example taken from official [PySerial documentation](https://pyserial.readthedocs.io/en/latest/shortintro.html))
+
+```python
+with serial.Serial('/dev/ttyS1', 19200, timeout=1) as ser:
+    x = ser.read()          # read one byte
+    s = ser.read(10)        # read up to ten bytes (timeout)
+    line = ser.readline()   # read a '\n' terminated line
+```
+
+This can be extended into sophisticated systems that offload, log, or even visually display data for a more tactile analysis (such as this [shameless plug](https://github.com/thetianshuhuang/serial-vis) for one of my own projects).
