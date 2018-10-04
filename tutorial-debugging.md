@@ -18,6 +18,8 @@ int main() {
 }
 ```
 
+One common application of this technique is to set the LED, or one channel of the LED, to toggle on and off at regular intervals in your code. Then, you can tell if your code is still running, or if it got stuck in an infinite loop somewhere.
+
 ## Serial Output
 If you need any amount of information to debug your program (sensor inputs, current motor power, etc), your best bet is to output these values via Serial (Also referred to as 'UART': Universal Asynchronous Receiver Transmitter)
 
