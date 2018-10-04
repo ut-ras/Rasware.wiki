@@ -1,4 +1,8 @@
-Welcome to the Rasware2013 wiki! Here we present documentation generated from the header files in RASLib. Check them out for reference!
+# Tutorial
+
+# Documentation
+
+Welcome to the Rasware wiki! Here we present documentation generated from the header files in RASLib. Check them out for reference!
 
 * [adc.h](https://github.com/ut-ras/Rasware2013/wiki/adc.h)
 * [common.h](https://github.com/ut-ras/Rasware2013/wiki/common.h)
