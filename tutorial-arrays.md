@@ -34,7 +34,7 @@ array[10] = 1;      // *refuses to compile*
 ```
 
 ## Strings
-On a related note, C doesn't have strings. Instead, we have ```char*```s: arrays of characters.
+On a related note, C doesn't have strings. Instead, we have ```char*```: arrays of characters.
 
 ```c
 char *thisIsAString = "This is a string.";
