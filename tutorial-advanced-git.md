@@ -16,3 +16,17 @@ To switch to another branch:
 ```shell
 git checkout foo
 ```
+
+To merge:
+```shell
+git merge foo    # Merges changes made in branch foo into the current branch
+```
+
+## Blame
+Ever want to know who indented with tabs or didn't include a function header?
+
+```shell
+git blame example.c
+```
+
+Just make sure no one [blames someone else](https://github.com/jayphelps/git-blame-someone-else).
