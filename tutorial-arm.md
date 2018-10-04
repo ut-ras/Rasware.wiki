@@ -55,7 +55,7 @@ So what's up with all of those three letter things, and all those two letter thi
 
 The three letter things you see at the start of almost every line are called instructions, and the two letter things like `r0` and `fp` are called registers. Registers are the places that a processor can take or store values for manipulation, it's much like the `ans` variable in your calculator, but there is more than one. The instructions are written almost like functions with parameters which can be registers or small numbers. For example `mov     r3, #1` tells the processor to move the number 1 to register 3. 
 
-0_o That looks very confusing and a lot harder to write than C/C++, why would you ever want to read or write assembly?
+0_o That looks very confusing and a lot harder to write than C/C++; why would you ever want to read or write assembly?
 
 ## Why or why not assembly?
 
