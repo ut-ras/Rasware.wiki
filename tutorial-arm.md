@@ -1,12 +1,15 @@
 # ARM Assembly
-
 All of your code gets compiled to assembly! Assembly is essentially a human-readable translation of machine code (which is what you flash to your TM4C) consisting of lots of binary instructions which tell your processor what to do. 
 
-## Compilation and an example
+## Why should I care?
+After you take 319k, you should hopefully never have to write raw assembly again. Why, then, should you (and must you) learn assembly?
 
+With simple tasks such as those you would usually find in embedded systems, compiler output is fairly predictable. With time sensitive tasks that are written in C, awareness of the machine code being executed therefore gives you a sense for how long code should take to execute, albeit only precise to an order of magnitude. While this shouldn't be important for Robotathon, for more complex tasks (such as [playing 44.1kHz audio](https://github.com/thetianshuhuang/rock-band) -> only 1814 clocks/tick!), this awareness can be critical.
+
+## Compilation and an example
 So what goes on behind the scenes when you run make, asking the compiler to compile your code for the TM4C?
 
-Here's the basic process: the compiler turns your high level (C or C++) code into ARM assembly, then the assembler turns that assembly into machine code, and finally the linker links all those files of machine code together along with libraries to create your final executable file. The same holds when compiling for your computer as well, it is just assembled into x86 assembly instead of ARM assembly.
+Here's the basic process: the compiler turns your high level (C or C++) code into ARM assembly, then the assembler turns that assembly into machine code, and finally the linker links all those files of machine code together along with libraries to create your final executable file. The same holds when compiling for your computer as well; it is just assembled into x86 assembly instead of ARM assembly.
 
 Here's an example of what the compilation process looks like:
 
@@ -74,7 +77,7 @@ Assembly is not so good at:
 
 Click [here](http://infocenter.arm.com/help/topic/com.arm.doc.qrc0006e/QRC0006_UAL16.pdf) for a quick reference guide to all the instructions which the TM4C supports (it does not support the full size ARM instruction set, just Thumb).
 
-**Challange**: Figure out what all the instructions in the assembly of our program do! The ones in the very beginning and end are especially tricky so you may have to read up on:
+**Challenge**: Figure out what all the instructions in the assembly of our program do! The ones in the very beginning and end are especially tricky so you may have to read up on:
 * The stack
 * Stack frames
 * The link register
