@@ -1,7 +1,7 @@
 # Advanced Debugging Techniques
 
 ## Logic Analyzer
-You probably can't afford a logic analyzer. But if you can, or someone has lent you theirs, you can set a pin to go high during an operation, pulse or toggle on a certain event, or transmit some other information. Then, if you probe the GPIO output pin, you can get precise, unobtrusive debug information.
+You probably [can't afford](https://www.saleae.com/) a logic analyzer. But if you can, or someone has lent you theirs, you can set a pin to go high during an operation, pulse or toggle on a certain event, or transmit some other information. Then, if you probe the GPIO output pin, you can get precise, unobtrusive debug information.
 
 For example:
 ```
