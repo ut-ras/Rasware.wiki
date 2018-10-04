@@ -37,3 +37,5 @@ A PID controller ([Proportional-Integral-Derivative Controller](https://en.wikip
 The PID control function ```f``` for a device with error ```e``` is a linear combination of the proportional, integral, and derivative terms:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=E=mc^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(t)=K_pe(t)+K_i\int_0^te(t)dt+K_d\frac{de(t)}{dt}"/></a>
+
+This variable can be something like your current robot heading or speed; the correction function will be a mapping from your drive train to a single variable (probably left-right power ratio).
