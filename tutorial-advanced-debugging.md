@@ -18,7 +18,7 @@ When probing pin F1, assuming no other functions modify that pin, the length of 
 **NOTE**: This can also be done with an oscilloscope. You can check out Oscilloscope probes at the ECE checkout desk, or use the RAS Oscilloscope.
 
 ## Advanced Serial Monitoring
-There's nothing special about RASLib's ```make uart```. It's simply a [UART decoder](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter).
+There's nothing special about RASLib's ```make uart```; it's simply a [UART decoder](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter).
 
 As such, there's absolutely nothing stopping you from making a more sophisticated tool. For example, Python's [pyserial](https://pythonhosted.org/pyserial/) is an excellent tool to use:
 
