@@ -1,4 +1,4 @@
-# Digital Signal Processing
+# Digital Signal Processing, Filtering, and Control
 
 Whenever you read in data, it will inevitably come with some amount of random noise.
 
@@ -27,3 +27,13 @@ Procedure MedianFilter(newValue, queue previousValues):
 ```
 
 This method, while requiring at least a partial sort of the data, is much more robust for outliers.
+
+## PID
+A PID controller ([Proportional-Integral-Derivative Controller](https://en.wikipedia.org/wiki/PID_controller) is a control scheme with three terms:
+- Proportional: the proportion of error from the desired position
+- Integral: integral of the error; a measure of historical deviation
+- Derivative: derivative of the error; how much the error is changing over time
+
+The PID control function ```f``` for a device with error ```e``` is then
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=E=mc^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?"f(t) = K_p e(t) + K_i \int_0^t e(t)dt + K_d \frac{de(t)}{dt}"/></a>
