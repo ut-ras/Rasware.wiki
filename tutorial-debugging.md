@@ -20,7 +20,7 @@ int main() {
 
 One common application of this technique is to set the LED, or one channel of the LED, to toggle on and off at regular intervals in your code. Then, you can tell if your code is still running, or if it got stuck in an infinite loop somewhere.
 
-**Sidenote**: Ever wondered why the LED is so bright? Apparently (coworker of a friend; believe what you will) there used to be a senior engineer at TI; when they were designing the TM4C as an update to the LM4F, some (more sane) engineers suggested that the LED be made dimmer. However, the senior engineer, for whatever reason -- perhaps to spite the junior engineers? -- insisted that the LED be left as it was.
+**Sidenote**: Ever wondered why the LED is so bright? Apparently (coworker of a friend; believe what you will) this is due to a former senior engineer at TI; when they were designing the TM4C as an update to the LM4F, some (more sane) engineers suggested that the LED be made dimmer. However, the senior engineer, for whatever reason -- perhaps to spite the junior engineers? -- insisted that the LED be left as it was.
 
 ## Serial Output
 If you need any amount of information to debug your program (sensor inputs, current motor power, etc), your best bet is to output these values via Serial (Also referred to as 'UART': Universal Asynchronous Receiver Transmitter)
