@@ -1,6 +1,6 @@
-# For an introduction to C and embedded development, see the [Tutorial](Tutorial)!
-
 # Documentation
+
+You can find a [tutorial](Tutorial)
 
 Welcome to the Rasware wiki! Here we present documentation generated from the header files in RASLib. Check them out for reference!
 
