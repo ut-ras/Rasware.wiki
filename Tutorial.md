@@ -1,8 +1,8 @@
 # Tutorial: Introduction to C and the TM4C
 
 ## The Basics
-1. [What is a TM4C?](tutorial-about)
-2. [Programming Environments, Version Control, and Linux](tutorial-programming)
+1. [Programming Environments, Version Control, and Linux](tutorial-programming)
+2. [What is a TM4C?](tutorial-about)
 3. [Introduction to C](tutorial-cbasics)
 4. [Variables and Data Types](tutorial-variables)
 5. [Control flow and Loops](tutorial-control)
