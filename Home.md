@@ -1,6 +1,6 @@
 # Documentation
 
-You can find a [tutorial](Tutorial)
+You can find a [tutorial](Tutorial) here.
 
 Welcome to the Rasware wiki! Here we present documentation generated from the header files in RASLib. Check them out for reference!
 
