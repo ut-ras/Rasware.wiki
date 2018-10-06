@@ -1,3 +1,5 @@
+# Sunday Oct 7 Tech Talk - see the [tutorial](Tutorial)
+
 # Documentation
 
 You can find a [tutorial](Tutorial) here.
