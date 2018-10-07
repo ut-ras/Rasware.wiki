@@ -17,6 +17,18 @@ When probing pin F1, assuming no other functions modify that pin, the length of 
 
 **NOTE**: This can also be done with an oscilloscope. You can check out oscilloscope probes at the ECE checkout desk for use in the ECE labs, or use the RAS Oscilloscope.
 
+One main advantage of this approach is that printing via Serial takes a really long time. For example, at a 80MHz clock speed and 115200 baud, transmitting just an 8-bit char will take over 5000 clock cycles! On the other hand, simply toggling a pin takes only 6:
+
+```
+; C code to toggle a pin will compile down to this
+; Instructions typically execute in 2 clock cycles on the TM4C
+LDR R0, [PIN_ADDR]   ; PIN_ADDR should be a register already loaded with the pin address
+EOR R0, R0, 0x04     ; Replace 0x04 with whatever needs to be toggled
+STR R0, [PIN_ADDR]
+```
+
+Therefore, this type of debugging is called **non-intrusive**.
+
 ## Advanced Serial Monitoring
 There's nothing special about RASLib's ```make uart```; it's simply a [UART decoder](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter).
 
