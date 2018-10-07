@@ -6,6 +6,7 @@ C is a programming language. This means that in order to run C code, you must fi
 
 If you've never written a C program before, as is custom, follow this example:
 ```shell
+touch hello.c
 emacs hello.c    # or other text editor
 ```
 
