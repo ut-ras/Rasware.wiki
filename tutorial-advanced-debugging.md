@@ -17,7 +17,7 @@ When probing pin F1, assuming no other functions modify that pin, the length of 
 
 **NOTE**: This can also be done with an oscilloscope. You can check out oscilloscope probes at the ECE checkout desk for use in the ECE labs, or use the RAS Oscilloscope.
 
-One main advantage of this approach is that printing via Serial takes a really long time. For example, at a 80MHz clock speed and 115200 baud, transmitting just an 8-bit char will take over 5000 clock cycles! On the other hand, simply toggling a pin takes only 6:
+One main advantage of this approach is that printing via Serial takes a really long time. For example, at a 80MHz clock speed on the processor and 115200 baud on the serial interface, transmitting just an 8-bit char will take over 5000 clock cycles! On the other hand, simply toggling a pin takes only 6:
 
 ```
 ; C code to toggle a pin will compile down to this
