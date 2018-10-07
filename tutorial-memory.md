@@ -59,6 +59,14 @@ When we set ```z = &y```, this means that ```z``` points to y. This now sets ```
 
 ## The Heap
 
+## Segmentation Faults
+
+A segmentation fault occurs when a program attempts to access memory that isn't owned by it. For example, by convention, the memory address ```0x0``` is always owned by the operating system; if you attempt to dereference ```0x0```, you'll get a segmentation fault.
+
+The TM4C has no operating system; you can access whatever you want. However, it does have many memory addresses that simply don't exist.
+
+For example, if you attempt to access ```0x4000.0000```, this memory address simply doesn't exist. In order to handle this, a fault handler branches to an infinite loop.
+
 <!--
 Plot twist: there's no heap. By default (and by what RASWare uses), the TM4C has no heap memory allocated.
 Put your mallocs and callocs away.
