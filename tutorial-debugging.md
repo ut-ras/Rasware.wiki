@@ -45,8 +45,8 @@ int main() {
     Printf("Hello World!\n");      // Printf (with a capital p; from uart.h) supports format
                                    // strings, but some data types may not be supported.
     int one = 1;
-    Printf("%d + %d = %d",         // %d is the format specifier for an int. The three '%d's are replaced
-           one, one, one + one);   // with 1, 1, and 1 + 1, respectively.
+    Printf("%d + %d = %d",         // %d is the format specifier for an int. The three
+           one, one, one + one);   // '%d's are replaced with 1, 1, and 1 + 1, respectively.
 }
 ```
 
