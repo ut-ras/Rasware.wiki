@@ -32,8 +32,8 @@ Putting this all together, our code is:
 #include <RASLib/inc/common.h>
 #include <RASLib/inc/motor.h>
 
-static tMotor left;
-static tMotor right;
+static tMotor *left;
+static tMotor *right;
 
 int main() {
     left = InitializeServoMotor(PIN_B6, false);
