@@ -8,15 +8,15 @@ Each variable is associated with a data type.
 By default, the following types are available:
 (this list is not complete)
 
-| Name | Size (bytes) | Description |
-| --- | --- | --- |
-| char | 1 | 8-bit number or single ASCII character |
-| int | 2 | 2-byte signed integer |
-| unsigned int | 2 | 2-byte unsigned integer |
-| long | 4 | Larger signed integer |
-| unsigned long | 4 | Larger unsigned integer |
-| float | 4 | 4-byte floating point number (decimal number) |
-| double | 8 | Larger floating point number |
+| Name | Size (bytes) | Format Specifier | Description |
+| --- | --- | --- | --- |
+| char | 1 | %c | 8-bit number or single ASCII character |
+| int | 2 | %d or %i | 2-byte signed integer |
+| unsigned int | 2 | %u | 2-byte unsigned integer |
+| long | 4 | %d or %i | Larger signed integer |
+| unsigned long | 4 | %u | Larger unsigned integer |
+| float | 4 | %f or %F | 4-byte floating point number (decimal number) |
+| double | 8 | %e, %E, %g, or %G | Larger floating point number |
 
 **NOTE**: ```long long``` (64-bit integer) isn't fully supported by our compiler. Using a ```long long``` is just asking for trouble, especially if you attempt to divide it.
 
