@@ -57,5 +57,6 @@ make flash
 make flash    # if the first one fails
 # Reset the TM4C AFTER the flash finishes
 # Please don't brick your TM4C
+# I've done it before and it sucks
 make uart
 ```
