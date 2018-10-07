@@ -22,10 +22,10 @@ By default, the following types are available:
 
 More explicit types can be accessed by adding ```#include <stdint.h>``` to the top of the program. This gives you access to the following types:
 
-| Name Format | Size | Example | Description |
-| --- | --- | --- | --- |
-| uintX_t | X | uint16_t | X-bit unsigned integer |
-| intX_t | X | int32_t | X-bit signed integer |
+| Name Format | Size | Format Specifier | Example | Description |
+| --- | --- | --- | --- | --- |
+| uintX_t | X | %d or %i | uint16_t | X-bit unsigned integer |
+| intX_t | X | %u | int32_t | X-bit signed integer |
 
 ## Declaring variables
 Declare a variable by putting the desired data type in front of the desired name:
