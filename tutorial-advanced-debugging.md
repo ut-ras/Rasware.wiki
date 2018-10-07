@@ -43,4 +43,4 @@ with serial.Serial('/dev/ttyS1', 19200, timeout=1) as ser:
     line = ser.readline()   # read a '\n' terminated line
 ```
 
-This can be extended into sophisticated systems that offload, log, or even visually display data for a more tactile analysis (such as this [shameless plug](https://github.com/thetianshuhuang/serial-vis) for one of my own projects).
+This can be extended into sophisticated systems that offload, log, or even visually display data for a more tactile analysis (such as this [shameless plug for one of my own projects](https://github.com/thetianshuhuang/serial-vis)).
