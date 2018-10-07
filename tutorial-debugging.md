@@ -34,17 +34,19 @@ int main() {
 }
 ```
 
-We can print out values via UART by passing 'format strings' into Printf:
+We can print out values via UART by passing 'format strings' into Printf. In order to use a format string, put the [format specifier](tutorial-variables) corresponding to the data type you want to print out into your string. Then, pass the variable as an argument in the function. This format specifier is then replaced with the value of your variable. If there are multiple format specifiers, simply add more arguments to the function; the format specifiers are then replaced in order.
 ```c
 #include <RASLib/inc/uart.h>
 
 int main() {
-    InitializeUART(115200);    // 115200 is the baudrate (number of bits per second).
-                               // This can be other numbers, but 115200 is generally
-                               // the highest stable baudrate.
-    Printf("Hello World!\n");  // Printf (with a capital p; from uart.h) supports format
-                               // strings, but some data types may not be supported.
-    Printf("%d + %d = %d", 1, 1, 2);
+    InitializeUART(115200);            // 115200 is the baudrate (number of bits per second).
+                                       // This can be other numbers, but 115200 is generally
+                                       // the highest stable baudrate.
+    Printf("Hello World!\n");          // Printf (with a capital p; from uart.h) supports format
+                                       // strings, but some data types may not be supported.
+    int one = 1;
+    Printf("%d + %d = %d",             // %d is the format specifier for an int. The three '%d's are replaced
+           one, one, one + one);       // with 1, 1, and 1 + 1, respectively.
 }
 ```
 
