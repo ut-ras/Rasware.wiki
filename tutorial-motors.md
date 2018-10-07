@@ -9,8 +9,8 @@ First, include the relevant files:
 
 Then, create the main loop, and declare the motors:
 ```c
-static tMotor left;
-static tMotor right;
+static tMotor *left;
+static tMotor *right;
 int main() {
 ```
 
