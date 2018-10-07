@@ -56,7 +56,6 @@ Now, we declare ```int **z```. ```int *z``` would be a pointer to an integer; ho
 When we set ```z = &y```, this means that ```z``` points to y. This now sets ```z``` to ```0x______F2```.
 
 <!--
-## The Stack
 
 ## The Heap
 Plot twist: there's no heap. By default (and by what RASWare uses), the TM4C has no heap memory allocated.
