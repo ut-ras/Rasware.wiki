@@ -16,8 +16,8 @@ int main() {
 
 Next, initialize the motors:
 ```c
-    left = InitializeServoMotor(PIN_B6, false);
-    right = InitializeServoMotor(PIN_B7, true);
+left = InitializeServoMotor(PIN_B6, false);
+right = InitializeServoMotor(PIN_B7, true);
 ```
 Note that the second argument can be either ```true``` or ```false```; this argument controls the direction.
 
