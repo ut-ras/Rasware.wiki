@@ -23,8 +23,18 @@ One common application of this technique is to set the LED, or one channel of th
 **Sidenote**: Ever wondered why the LED is so bright? Apparently (coworker of a friend; believe what you will) this is due to a former senior engineer at TI; when they were designing the TM4C as an update to the LM4F, some (more sane) engineers suggested that the LED be made dimmer. However, the senior engineer, for whatever reason -- perhaps to spite the junior engineers? -- insisted that the LED be left as it was, and had the clout to have it so.
 
 ## Serial Output
-If you need any amount of information to debug your program (sensor inputs, current motor power, etc), your best bet is to output these values via Serial (Also referred to as 'UART': Universal Asynchronous Receiver Transmitter)
+If you need any amount of information to debug your program (sensor inputs, current motor power, etc), your best bet is to output these values via Serial (Also referred to as 'UART': Universal Asynchronous Receiver Transmitter).
 
+As an example, here's Hello World, except with UART instead of stdout:
+```c
+#include <RASLib/inc/uart.h>
+int main() {
+    InitializeUART(115200);
+    Printf("Hello World!\n");
+}
+```
+
+We can print out values via UART by passing 'format strings' into Printf:
 ```c
 #include <RASLib/inc/uart.h>
 
