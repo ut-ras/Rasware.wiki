@@ -2,6 +2,7 @@
 
 Computer memory is organized as a continuous block of addresses index by an integer. These integers are typically 32-bit (for 32-bit systems such as ARM Cortex M4 and x86) or 64-bit (for 64 bit systems such as x86-64).
 
+| Description | Address Range |
 | --- | --- |
 | Flash ROM | 0x0000.0000 - 0x0003FFFF |
 | (empty) | 0x0004.0000 - 0x1FFF.FFFF |
