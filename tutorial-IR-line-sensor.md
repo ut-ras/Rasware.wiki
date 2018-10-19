@@ -130,6 +130,8 @@ void gpioLineSensorDemo(void){
     }
     Printf("\r");
 ```
+For further reading, visit the [linesensor.h wiki page](https://github.com/ut-ras/Rasware/wiki/linesensor.h), which includes more advanced methods (and documentation) to take data, such as using I2C protocols, bitpacking, and reading every n seconds/microseconds.
+
 
 ***
 
