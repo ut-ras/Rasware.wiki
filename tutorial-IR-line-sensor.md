@@ -3,17 +3,19 @@ _How can objects be real if your sensors aren't real?_
 
 This tutorial is one of two that covers the following sensors:
 * **IR line sensor**
-* **IR distance sensor**
+* **[IR distance sensor](https://github.com/ut-ras/Rasware/wiki/tutorial-IR-distance-sensor/)**
 
 ***
 ### IR Line Sensor
-This sensor needs the following header file to access the relevant functions.
+This sensor needs the following header files to access the relevant functions.
 ```c
 #include "RASLib/inc/common.h"
 #include "RASLib/inc/linesensor.h"
 ```
 
-After you include this header in file, create a new c function called _initGPIOLineSensor_. Declare a new tLineSensor and a tBoolean for initialization outside of it, and initialize the tLineSensor inside of it.
+After you include this header in file, let's create two functions, _initGPIOLineSensor_ and _gpioLineSensorDemo_. We can use the initializer and your own method to grab the line sensor data for your final robot.
+
+For _initGPIOLineSensor_, declare a new tLineSensor and a tBoolean for initialization outside of it, and initialize the tLineSensor inside of it.
 
 ```c
 static tLineSensor *lSensor;
@@ -38,8 +40,7 @@ void initGPIOLineSensor(void){
 ```
 You can find a full list of pins to use at [the GPIO pins page](https://github.com/ut-ras/Rasware/wiki/GPIO-pins).
 
-Now you can create a main function to run, let's call it _gpioLineSensorDemo_.
-This function should loop until a key is pressed, and on every loop it reads from the
+_gpioLineSensorDemo_ should loop until a key is pressed, and on every loop it reads from the
 line sensor and output it on the console.
 ```c
 void gpioLineSensorDemo(void){
