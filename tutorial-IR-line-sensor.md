@@ -15,7 +15,7 @@ This sensor needs the following header files to access the relevant functions.
 
 After you include this header in file, let's create two functions, _initGPIOLineSensor_ and _gpioLineSensorDemo_. We can use the initializer and your own method to grab the line sensor data for your final robot.
 
-For _initGPIOLineSensor_, declare a new tLineSensor and a tBoolean for initialization outside of it, and initialize the tLineSensor inside of it.
+For _initGPIOLineSensor_, declare a new tADC and a tBoolean for initialization outside of it, and initialize the tADCinside of it.
 
 ```c
 static tADC *adc[4];
