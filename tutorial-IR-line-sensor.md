@@ -44,7 +44,7 @@ _gpioLineSensorDemo_ should loop until a key is pressed, and on every loop it re
 line sensor and output it on the console.
 ```c
 void gpioLineSensorDemo(void){
-    printf("Press any key to quit\n");
+    Printf("Press any key to quit\n");
 
     //loop until key is pressed
     while(!KeyWasPressed()){
@@ -57,7 +57,7 @@ This translates to:
         //LineSensorReadArray fills an array with float values from the sensor.
         //since it passes by reference, the array doesn't need to be explicitly returned.
         if(!LineSensorReadArray(lSensor, line)){
-            printf("Line Sensor Error.\n");
+            Printf("Line Sensor Error.\n");
             exit(-1);
         }
 ```       
@@ -70,15 +70,15 @@ Let's format it like this:
 So to do this, we want to print out the values of the array in order, so let's use a for loop.
 
 ```c
-        printf("Line Sensor: [");
+        Printf("Line Sensor: [");
         for(int i = 0; i < 8; i++){
-            printf("%.2f", line[i]);
+            Printf("%.2f", line[i]);
             if(i < 7)   //format the comma+space unless it's the last entry
-                printf(", ");
+                Printf(", ");
         }
-        printf("]");
+        Printf("]");
     }
-    printf("\r");  //'\r' is the carriage return. It clears the line just printed. It can be replaced with \n if you want to keep all the iterations of data.
+    Printf("\r");  //'\r' is the carriage return. It clears the line just printed. It can be replaced with \n if you want to keep all the iterations of data.
 ```
 
 Now you should be able to call both these methods in your main and run it on your robot!
@@ -110,23 +110,30 @@ void initGPIOLineSensor(void){
 }
 
 void gpioLineSensorDemo(void){
-    printf("Press any key to quit\n");
+    Printf("Press any key to quit\n");
 
     //loop until key is pressed
     while(!KeyWasPressed()){
         float line[8];
         //LineSensorReadArray fills an array with float values from the sensor.
         if(!LineSensorReadArray(lSensor, line)){
-            printf("Line Sensor Error.\n");
+            Printf("Line Sensor Error.\n");
             exit(-1);
         }
-        printf("Line Sensor: [");
+        Printf("Line Sensor: [");
         for(int i = 0; i < 8; i++){
-            printf("%.2f", line[i]);
+            Printf("%.2f", line[i]);
             if(i < 7)   //format the comma+space unless it's the last entry
-                printf(", ");
+                Printf(", ");
         }
-        printf("]");
+        Printf("]");
     }
-    printf("\r");
+    Printf("\r");
 ```
+
+***
+
+#### This page references the following pages:
+1. [linesensor.h wiki page](https://github.com/ut-ras/Rasware/wiki/linesensor.h#linesensorreadarray)
+2. [GPIO pins reference wiki page](https://github.com/ut-ras/Rasware/wiki/GPIO-pins)
+3. [GPIO Line Sensor Demo from RASDemo](https://github.com/ut-ras/Rasware/blob/master/RASDemo/GPIOLineSensorDemo.c)
