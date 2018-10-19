@@ -95,7 +95,10 @@ void IRSensorDemo(void){
     Printf("\n");
 ```
 
+***
+
 #### This page references the following pages:
-1. [linesensor.h wiki page](https://github.com/ut-ras/Rasware/wiki/linesensor.h#linesensorreadarray)
+1. [adc.h wiki page](https://github.com/ut-ras/Rasware/blob/master/RASLib/inc/adc.h)
+https://github.com/ut-ras/Rasware/blob/master/RASLib/inc/adc.h
 2. [GPIO pins reference wiki page](https://github.com/ut-ras/Rasware/wiki/GPIO-pins)
-3. [GPIO Line Sensor Demo from RASDemo](https://github.com/ut-ras/Rasware/blob/master/RASDemo/GPIOLineSensorDemo.c)
+3. [IR Distance Sensor Demo from RASDemo](https://github.com/ut-ras/Rasware/blob/master/RASDemo/IRSensorDemo.c)
