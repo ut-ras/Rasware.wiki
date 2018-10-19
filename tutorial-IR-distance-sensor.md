@@ -40,14 +40,14 @@ Next is testing the distance sensor. Let's write a demo function _IRSensorDemo_.
 This demo should read in the values of the distance sensor indefinitely until the user stops it with a keypress.
 ```c
 void IRSensorDemo(void){
-    printf("Press any key to quit\n");
+    Printf("Press any key to quit\n");
     
     //loop until key is pressed
     while(!KeyWasPressed()){
 ```
 To read from the distance sensor, we can use the function ADCRead(); It takes in one address of an initialized pin and returns a float distance. Since we initialized the adc[] variable, we use each index as the parameter.
 ```c
-        printf(
+        Printf(
             "IR values:  %1.3f,  %1.3f,  %1.3f,  %1.3f\r",
             ADCRead(adc[0]),
             ADCRead(adc[1]),
@@ -80,11 +80,11 @@ void initIRSensor(void){
 }
 
 void IRSensorDemo(void){
-    printf("Press any key to quit\n");
+    Printf("Press any key to quit\n");
     
     //loop until key is pressed
     while(!KeyWasPressed()){
-        printf(
+        Printf(
             "IR values:  %1.3f,  %1.3f,  %1.3f,  %1.3f\r",
             ADCRead(adc[0]),
             ADCRead(adc[1]),
@@ -92,5 +92,10 @@ void IRSensorDemo(void){
             ADCRead(adc[3])
             );
     }
-    printf("\n");
+    Printf("\n");
 ```
+
+#### This page references the following pages:
+1. [linesensor.h wiki page](https://github.com/ut-ras/Rasware/wiki/linesensor.h#linesensorreadarray)
+2. [GPIO pins reference wiki page](https://github.com/ut-ras/Rasware/wiki/GPIO-pins)
+3. [GPIO Line Sensor Demo from RASDemo](https://github.com/ut-ras/Rasware/blob/master/RASDemo/GPIOLineSensorDemo.c)
