@@ -1,4 +1,4 @@
-# Sunday Oct 7 Tech Talk - see the [Tutorial](Tutorial)
+# Friday Oct 19th Tech Talk - see the [Tutorial](Tutorial)
 
 # Documentation
 
