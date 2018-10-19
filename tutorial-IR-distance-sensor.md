@@ -99,6 +99,5 @@ void IRSensorDemo(void){
 
 #### This page references the following pages:
 1. [adc.h wiki page](https://github.com/ut-ras/Rasware/blob/master/RASLib/inc/adc.h)
-https://github.com/ut-ras/Rasware/blob/master/RASLib/inc/adc.h
 2. [GPIO pins reference wiki page](https://github.com/ut-ras/Rasware/wiki/GPIO-pins)
 3. [IR Distance Sensor Demo from RASDemo](https://github.com/ut-ras/Rasware/blob/master/RASDemo/IRSensorDemo.c)
