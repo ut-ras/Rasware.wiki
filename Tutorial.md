@@ -12,6 +12,8 @@
 9. [Arrays](tutorial-arrays)
 10. [Make and Make accessories](tutorial-make)
 11. [Motors](tutorial-motors)
+12. [IR Line Sensor](tutorial-IR-line-sensor)
+13. [IR Distance Sensor](tutorial-distance-sensor)
 
 ## Advanced Topics
 1. [How not to be an asshole: Convention and Standard Practices](tutorial-convention)
