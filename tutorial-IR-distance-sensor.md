@@ -55,7 +55,7 @@ To read from the distance sensor, we can use the function ADCRead(); It takes in
             ADCRead(adc[3])
             );
     }
-    printf("\n");
+    Printf("\n");
 }
 ```
 Now you should be able to call both these methods in your main and run it on your robot! Here's the full code for the IR Distance Sensor:
