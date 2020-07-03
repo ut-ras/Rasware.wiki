@@ -1,5 +1,13 @@
 [Go to the source code for adc.h](https://github.com/ut-ras/Rasware2013/tree/master/RASLib/inc/adc.h)
 
+### _Hardware Limitations_
+ADC functionality is only supported on the following pins:
+ * `PB4`|`PB5`
+ * `PD0`|`PD1`|`PD2`|`PD3`
+ * `PE0`|`PE1`|`PE2`|`PE3`|`PE4`|`PE5`
+
+View a [pinout](https://arduining.files.wordpress.com/2014/04/tiva_c_launchpad_pinout_001b.jpg) to see where these pins are located on your TM4c (or you can just look at your TM4C).
+
 ### _Includes_
 
  * `#include "gpio.h"`
@@ -21,7 +29,7 @@
 
 Initializes an ADC on a pin
 
-`tADC *InitializeADC(tPin pin);`
+`tADC* InitializeADC(tPin pin);`
 
 **Parameters:**
  * `pin` Pin plugged into a servo
@@ -47,7 +55,7 @@ Returns the voltage on the pin provided to InitializeADC as a % of 3.3V. (%'s ar
  * Value measured as a percentage
 
 **Notes:**
- * if the ADC is not continously reading, then the function will busy wait for the results
+ * if the ADC is not continuously reading, then the function will busy wait for the results
 
 ***
 
@@ -66,7 +74,7 @@ Sets up an ADC to be run in the background
 
 ### `ADCReadContinuouslyUS`
 
-Sets up an ADC to read indefinitly
+Sets up an ADC to read indefinitely
 
 `void ADCReadContinuouslyUS(tADC *adc, tTime us);`
 
@@ -82,7 +90,7 @@ Sets up an ADC to read indefinitly
 
 ### `ADCReadContinuously`
 
-Sets up an ADC to read indefinitly
+Sets up an ADC to read indefinitely
 
 `void ADCReadContinuously(tADC *adc, float s);`
 
