@@ -1,8 +1,6 @@
-# Friday Oct 19th Tech Talk - see the [Tutorial](Tutorial)
-
 # Documentation
 
-You can find a [tutorial](Tutorial) here.
+You can find various programming and sensor [tutorials here](Tutorial).
 
 Welcome to the Rasware wiki! Here we present documentation generated from the header files in RASLib. Check them out for reference!
 
